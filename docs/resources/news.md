@@ -27,6 +27,7 @@ description: "追踪 Infor 及 CloudSuite 生态的 2026 年新闻、产品大�
 | 2026-11-04 | **2026.10 三条产品线 AI 细节公布** | Infor 连发 Automotive / Distribution / CPQ 官方博客，把 10 月发布的「可执行的 AI」拆到具体动作；同日 [ERP News](https://erpnews.com/infor-details-ai-agents-for-distribution-erp-warehouse-picking-and-finance/) 与 ERP Today 逐项梳理 |
 | 2026-11-05 | **Agentic Enterprise** 网络研讨 | 面向公共部门与服务组织的 AI & 自动化路线图研讨（美东 11:00，1 小时），展示 Infor **AI Adoption Hub**（为客户生成定制化 AI 路线图） |
 | 2026-11-06 | **Infor 官宣连续第 6 年入选 Gartner 云 ERP 领导者** | 2026 MQ 基于「执行力 × 愿景完整性」评选；同期 2026 Critical Capabilities 报告中 Infor 在 **2 个 Use Cases 得分最高**；Microsoft 同日官宣入选同一象限 |
+| 2026-11-12 | **Infor × Anthropic 合作：Infor Industry AI for Claude** | 芝加哥官宣；基于开放 **MCP** 的双向连接器（读 Infor 数据 + 执行逐次获批动作），首批面向生产计划员 / 采购员 / 客服代表三类角色；Claude 被指定为 Infor 产品首选 AI 助手、Claude 模型为 Industry AI 首选模型；仅对部分 **Velocity Suite** 客户开放，需自备 Claude 许可（详见下文速览第五节） |
 | 2026（全年） | **IBM i ERP 组合现代化** | XA / LX / System21 现代化路线图落地：IBM i 7.6 支持、REST API、System i Workspace Liberty 浏览器 UI（Q3 2026）；经 Multi-Tenant Infor OS + ION/BOD 的混合现代化路径（无需全量云迁移） |
 
 ---
@@ -81,7 +82,7 @@ description: "追踪 Infor 及 CloudSuite 生态的 2026 年新闻、产品大�
 
 ## 🆕 2026 年 11 月生态速览（本次更新）
 
-> 记录 2026-11-02 ~ 11-12 期间可核实的新动态。这是官方新闻室 11 月唯一一条正式公告之外，从官方博客、分析机构与行业媒体补齐的部分。
+> 记录 2026-11-02 ~ 11-12 期间可核实的新动态。除官方新闻室 11 月两条正式公告（Gartner 认可 11-06、Anthropic 合作 11-12）外，其余从官方博客、分析机构与行业媒体补齐。
 
 ### 一、Gartner 2026 云 ERP 魔力象限：连续第六年 Leader
 
@@ -126,6 +127,23 @@ description: "追踪 Infor 及 CloudSuite 生态的 2026 年新闻、产品大�
 - **官方研究背景**：2026-10-06 新闻稿[《Infor Unveils Its Expanded Infor Industry AI》](https://www.infor.com/news/infor-unveils-its-expanded-infor-industry-ai)的标题口径为「三分之二企业认为现成 AI 不够用」，即上文 YouGov 调研的 68%。
 - **Infor 中国区**：本轮检索**未发现 11 月新增的本土客户官宣**。此前收录的 4 家本土新客户与 2 个海外交付节点见下文专题，「公开信息少」的成因保持不变。
 - ⚠️ **同名干扰项再提醒**：`INFOR／亿富智能装备`（东莞研磨设备企业）2026-11-02~03 亮相巴塞罗那欧洲锂电池峰会、`Informa／英富曼` 授权业务更名，均与 Infor 软件无关；检索中文资料时务必区分。
+
+### 五、Infor × Anthropic 合作：Infor Industry AI for Claude（2026-11-12）
+
+Infor 于芝加哥官宣与 Anthropic 达成合作，推出 **Infor Industry AI for Claude**（插件 + 连接器）——这是 2026.10「MCP 单一受治理接口」路线的**首个旗舰级双向落地**：
+
+| 项 | 内容 |
+|---|---|
+| 形态 | 插件 + 连接器，基于开放 **MCP** 标准：经 Infor MCP server 把运营数据接入 Claude，并把获批动作写回 Infor |
+| 首批角色 | **生产计划员、采购员、客服代表**三类（排查风险生产订单、替代供应商 / 加急采购、通话中确认交期） |
+| 获批动作 | 创建采购单、为紧急订单重新分配库存、意外停机后调整产线、发运订单、更新 PO 等——**逐次变更需用户明确批准**，非一次性授权 |
+| 治理 | 单点登录 + **沿用 Infor 既有角色权限**；连接器识别用户身份 / 角色 / 站点；操作**记录在 Infor**（审计在系统内而非聊天记录） |
+| 战略口径 | **Claude 成为 Infor 产品交互的首选 AI 助手，Claude 模型成为 Industry AI 解决方案的首选模型** |
+| 可用性 | 仅向**部分 Velocity Suite 客户**开放；客户需自备 Claude 许可（Team / Enterprise 计划须 Owner 先启用连接器），管理员激活连接器；官方称将逐步增加角色、技能与应用 |
+| 定位 | Velocity Suite 仍是基础（治理、本体、行业用例）；Claude 连接器是补充入口，**不取代** GenAI Assistant 与角色工作台 |
+
+- 来源：[Infor 官方新闻稿（2026-11-12）](https://www.infor.com/en-au/news/infor-and-anthropic-announce-partnership)｜[Infor 官方博客 — From insight to action](https://www.infor.com/en-au/blog/claude-in-manufacturing-operations)｜[Claude 连接器产品页](https://www.infor.com/platform/enterprise-ai/claude-connector)｜[ERPimplementation.eu 周报（11-17~21）](https://www.erpimplementation.eu/en/erp-weekly-watch-17-21-november-2026-acquisition-sovereign-cloud-ai-agents)
+- **口径提示**：官方公告面向「制造业运营」，**未点名 LN**；第三方解读（zodioo）指出公开配置指南以 **M3** 为例。对 LN 用户而言，2026.10 公告的 MCP 架构口径（读走 OData REST / 写走 ION BOD）仍适用，但连接器在 LN 租户的实际可用性请逐租户确认；另 Claude 许可费用由客户自付，不在 ERP 许可内。完整拆解见 [Infor LN AI 智能体架构专题页](ln-ai-agents-mcp.md#claude-connector)。
 
 ---
 
@@ -253,5 +271,5 @@ Infor 是面向行业的云企业软件公司，由 **Koch** 全资持有；产�
 
 ---
 
-**最后更新**：2026-11-12
+**最后更新**：2026-11-25
 **维护者**：崔文远 Troy Cui

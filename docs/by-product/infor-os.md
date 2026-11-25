@@ -53,6 +53,7 @@ description: "Infor OS 平台资源导航，收录 Infor OS、ION、Ming.le 等�
 | **Process Mining** | 诊断层（先发现瓶颈，再自动化），已引入 GenAI 流程摘要 | 已发布 |
 | **Value+** | 预置自动化目录，可在 CloudSuite 内按角色/流程/行业浏览启用 | 已发布 |
 | **MCP 连接** | 经 ION API Gateway 把任意外部 API 转为 MCP 工具，直连 Data Fabric / Process Intelligence / EPM / RPA / Birst | Limited availability（2026-10） |
+| **Claude Connector（Infor Industry AI for Claude）** | 与 Anthropic 合作（2026-11-12）：基于 MCP 的双向连接器，首批面向生产计划员 / 采购员 / 客服代表三类角色，逐次获批后可写回 Infor；仅部分 Velocity Suite 客户可用（[专题拆解](../resources/ln-ai-agents-mcp.md#claude-connector)） | 已官宣（2026-11，limited） |
 | **Infor AI（原 Coleman AI）** | 历史品牌名（2025.x 含 Microsoft Copilot 集成、预测分析、自然语言查询 NLQ） | 演进中 |
 | **Birst Analytics** | 云端 BI 与数据分析平台（详见 [Infor Birst](birst.md)） | 已发布 |
 
@@ -115,4 +116,4 @@ graph TB
 
 ---
 
-**最后更新**：2026-11-12
+**最后更新**：2026-11-25

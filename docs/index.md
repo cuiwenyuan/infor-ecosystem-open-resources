@@ -161,6 +161,13 @@ description: "Infor 生态开放资源导航站首页，提供论坛、顾问公
 
 ### 📅 项目动态
 
+#### 2026-11-25
+- 🤝 **同步 Infor × Anthropic 重磅合作「Infor Industry AI for Claude」（2026-11-12 芝加哥官宣）**至四个页面
+  - `resources/ln-ai-agents-mcp.md`：新增「后续动态：Claude 连接器」章节（基于 MCP 的双向连接器、首批 3 角色、逐次批准治理、Velocity Suite 定位、LN 口径提示），术语表与来源清单同步更新
+  - `resources/news.md`：大事件时间线补 11-12 行；「2026 年 11 月生态速览」新增第五节（形态 / 角色 / 治理 / 战略口径 / 可用性表格 + 4 条来源）
+  - `resources/release-notes.md`：新增「2026-11-12 生态大事」小节；`by-product/infor-os.md` Velocity Suite 组件表新增 Claude Connector 行
+  - 口径：官方公告未点名 LN、公开配置指南以 M3 为例，各页均做中立提示
+
 #### 2026-11-12
 - 🔄 **「行业动态」与「版本动态」同步 2026 年 11 月上旬生态更新**（`resources/news.md`、`resources/release-notes.md`）：多轮检索官方新闻室、官方博客、Gartner 相关公告与行业媒体，全部附来源链接与日期
   - **分析师口径修正**：Gartner 云 ERP 魔力象限由「2025 连续第 5 年」更新为「**2026 连续第 6 年**」（报告 11-02 发布、Infor 11-06 官宣）；补 2026 Critical Capabilities「2 个 Use Cases 得分最高」、WMS 8× 与 WFM 领导者公告日期；加入 Gartner 不背书厂商的免责提示

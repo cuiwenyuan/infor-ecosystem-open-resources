@@ -2,6 +2,9 @@
 
 本页面记录 Infor 生态开放资源导航站的重大更新。
 
+## 2026-11-25
+- **同步 Infor × Anthropic 合作「Infor Industry AI for Claude」（2026-11-12 官宣）**：专题页（`ln-ai-agents-mcp.md`）新增「后续动态：Claude 连接器」章节（`#claude-connector` 锚点），行业动态 / 版本动态 / Infor OS 页同步更新，含首批 3 角色（生产计划员 / 采购员 / 客服代表）、MCP 双向读写、逐次批准治理、Velocity Suite 定位，以及「官方未点名 LN、公开配置指南以 M3 为例」的中立口径；术语表与来源清单同步扩充
+
 ## 2026-11-12
 - **新增「Infor LN AI 智能体架构」专题页（`resources/ln-ai-agents-mcp.md`）**：围绕 Infor LN 经 MCP 暴露 6,000+ OData API、100+ 单体智能体收敛为 12 个 domain agents 两个关键数字，完整拆解 MCP（ION API Gateway 转 MCP server、读走 OData REST / 写走 ION BOD）、A2A 协议（连 Copilot / ServiceNow、垂直 vs 水平轴）、12 个领域智能体矩阵与分销 7 类业务 agent、治理与安全、汽车行业缺料检查端到端流程、Pexon 技术深潜、Infor vs SAP 开放/控制格局；含 4 张 mermaid 图、术语表与 11 条来源；`mkdocs.yml` 新增「学习中心 → Infor LN AI 智能体架构」导航，并与 `release-notes.md` / `infor-os.md` / `ln.md` 交叉引用
 - **行业动态页（`resources/news.md`）新增「2026 年 11 月生态速览」章节**：Gartner 2026 云 ERP 魔力象限（11-02 报告 / 11-06 官宣连续第 6 年 Leader）、2030 两条预测、ERX 术语溯源、2026.10 三条产品线 AI 落地细节、瓦努阿图政府签约、商业与生态侧信号，全部附来源链接

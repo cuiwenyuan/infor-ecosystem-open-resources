@@ -102,6 +102,20 @@ Infor 于 11 月 4 日连发三篇官方博客，把 10 月发布中的「可执
 
 > ⚠️ 可用性口径：据 [ERP Today](https://erp.today/infor-builds-ai-agents-into-automotive-distribution-and-cpq-software/) 与 [ERP News](https://erpnews.com/infor-details-ai-agents-for-distribution-erp-warehouse-picking-and-finance/)，这批公告未提供可测量的客户成效，亦未附逐产品 entitlement / availability 矩阵；启用步骤以 [Infor Community 发布页](https://community.infor.com/releases/october2026/distribution) 为准，规划升级前请向厂商确认版本、地区、许可档位与启用条件。
 
+### 🤝 2026-11-12 生态大事：Infor × Anthropic — Infor Industry AI for Claude
+
+> 2026.10「MCP 单一受治理接口」路线的首个旗舰级双向落地。架构拆解见 [Infor LN AI 智能体架构专题页](ln-ai-agents-mcp.md#claude-connector)；生态侧解读见 [行业动态](news.md)。
+
+| 项目 | 详情 |
+|------|------|
+| **官宣** | 2026-11-12，芝加哥：Infor 与 Anthropic 合作推出 **Infor Industry AI for Claude**（插件 + 连接器） |
+| **协议** | 基于开放 **MCP** 标准，双向：经 Infor MCP server 读运营数据，逐次获批动作写回 Infor |
+| **首批角色** | 生产计划员 / 采购员 / 客服代表（排查风险生产订单、替代供应商下单、通话中确认交期） |
+| **治理** | 沿用 Infor 既有角色权限 + 单点登录；逐次变更需明确批准；操作记录在 Infor（审计在系统内） |
+| **战略口径** | Claude = Infor 产品交互首选 AI 助手；Claude 模型 = Industry AI 首选模型 |
+| **可用性** | 部分 Velocity Suite 客户；需自备 Claude 许可；管理员激活连接器。官方公告未点名 LN，公开配置指南以 M3 为例，LN 侧可用性请逐租户确认 |
+| **官方链接** | [新闻稿](https://www.infor.com/en-au/news/infor-and-anthropic-announce-partnership) ｜ [官方博客](https://www.infor.com/en-au/blog/claude-in-manufacturing-operations) ｜ [连接器产品页](https://www.infor.com/platform/enterprise-ai/claude-connector) |
+
 ### SunSystems Cloud — 2025 年 10 月更新
 
 | 项目 | 详情 |
@@ -182,4 +196,4 @@ Infor 于 11 月 4 日连发三篇官方博客，把 10 月发布中的「可执
 
 ---
 
-**最后更新**：2026-11-12
+**最后更新**：2026-11-25
