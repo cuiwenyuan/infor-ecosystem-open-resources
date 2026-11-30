@@ -5,7 +5,7 @@
 ## 2026-11-30
 - **深化专题页 Claude 连接器章节**（`resources/ln-ai-agents-mcp.md`）：依据 Infor 官方连接器产品页与官方博客，把「后续动态」扩写为 4 小节（与本页既有口径逐条对照表、三角色端到端场景、Claude→MCP server→Industry AI 读写时序图、定位与边界）；来源清单增至 15 条
 - **锚点修复**：为被交叉引用的 4 个中文标题补显式锚点（`#mcp-impl` / `#auth-remains` / `#governance` / `#open-vs-control`），避免 MkDocs 中文标题 slug 压扁导致断链；双站 `--strict` 构建 0 断链
-- **行业动态页（`resources/news.md`）补入 2 条海外 LN 项目线索 + 国内公众号观察**：Relyans Max（2026-10-16 完成 Infor LN 端到端业务流程模拟，来源未披露 go-live 日期）、Particle Measuring Systems（2026-10-20 招聘信息：以 LN 替换 IFS ERP，目标 2027-07 上线，含 12 类第三方集成），均标注第三方来源 / 非官宣口径；新增「🌍 海外 Infor LN 项目新线索」「📱 国内公众号如何解读 Infor AI」两节，收录凡泰 FinAIOS / Fino AI 实验室 11-17 与 zodioo 11-13 的场景解读，明确非客户签约新闻；主时间线补 10-16 / 10-20 两行
+- **行业动态页（`resources/news.md`）补入 2 条海外 LN 项目线索 + 国内公众号观察**：Relyans Max（Project Pegasus / 实施伙伴 TSnT / 客户原帖披露计划 2026-11-01 go-live，是否如期待确认）、Particle Measuring Systems（2026-10-20 招聘信息：以 LN 替换 IFS ERP，目标 2027-07 上线，含 12 类第三方集成），均标注第三方来源 / 非官宣口径；新增「🌍 海外 Infor LN 项目新线索」「📱 国内公众号如何解读 Infor AI」两节，收录凡泰 FinAIOS / Fino AI 实验室 11-17 与 zodioo 11-13 的场景解读，明确非客户签约新闻；主时间线补 10-16 / 10-20 两行
 
 ## 2026-11-25
 - **同步 Infor × Anthropic 合作「Infor Industry AI for Claude」（2026-11-12 官宣）**：专题页（`ln-ai-agents-mcp.md`）新增「后续动态：Claude 连接器」章节（`#claude-connector` 锚点），行业动态 / 版本动态 / Infor OS 页同步更新，含首批 3 角色（生产计划员 / 采购员 / 客服代表）、MCP 双向读写、逐次批准治理、Velocity Suite 定位，以及「官方未点名 LN、公开配置指南以 M3 为例」的中立口径；术语表与来源清单同步扩充

@@ -21,7 +21,7 @@ description: "追踪 Infor 及 CloudSuite 生态的 2026 年新闻、产品大�
 | 2026-07-01 | **CloudSuite 2026.07 GA** | 官方文档库版本号推进至 2026.07（接续 2026.04 / 2026.06）；Automotive 等行业版增强（销售计划需求分析工作台、AI 销售合同履约、CFO 运营支出管理） |
 | 2026-10-06 ~ 10-08 | **Infor Velocity Week 2026（Orlando）** | Infor 年度 AI 旗舰活动；同期发布 Industry AI 架构下一演进与 Velocity Suite 扩展（自适应 UX、新治理模型、更多 Industry AI Agents；GenAI Knowledge Hub GA；MCP 连接 limited availability） |
 | 2026-10 | **CloudSuite 2026.10（October 2026 发布）** | 主题"可执行的 AI"：LN 会话内 GenAI 提示管理、M3 H5 自然语言搜索、XtendM3 AI Review、Birst 仪表板自然语言生成、350+ 预置用例的 Infor IQ 语义层、各行业 Industry AI Agents 矩阵 |
-| 2026-10-16 | **Relyans Max 完成 Infor LN 端到端业务流程模拟**（美国密歇根 Lapeer） | 数月开发/准备/培训后完成模拟；来源为第三方活动聚合站（客户侧动态），未披露 go-live 日期（详见下文「海外 Infor LN 项目新线索」） |
+| 2026-10-16 | **Relyans Max 完成 Infor LN 端到端业务流程模拟**（美国密歇根 Lapeer） | 客户侧动态（原帖 10-19 发布）：Project Pegasus、实施伙伴 TSnT、计划 11-01 go-live（是否如期待确认）；详见下文「海外 Infor LN 项目新线索」 |
 | 2026-10-20 | **Particle Measuring Systems 发布 Infor LN 集成工程师招聘** | 以 **Infor LN 替换 IFS ERP**；2026-10 起接口构建与测试，目标 **2027-07 Go-Live** + hypercare（Workday 验证的招聘信息，非官宣） |
 | 2026-10-27 | **AI That Moves Your Industry Forward** 产品数字发布会 | Velocity Suite 下一阶段 Industry AI 数字活动（美东 10:00，另有 10/29 场次）；同期推出 **Infor GenAI Public Knowledge Hub**（免费向所有多租户客户开放，无需 Velocity Suite 订阅） |
 | 2026-11-02 | **Gartner 发布 2026 云 ERP 魔力象限** | 《Magic Quadrant for Cloud ERP for Product-Centric Enterprises》（Tomas Kienast 等 5 人）；判断「agentic AI 成为主导创新」，并给出 2030 年 >50% 基础 ERP 任务由 AI 自主执行等预测 |
@@ -233,13 +233,14 @@ Infor 于芝加哥官宣与 Anthropic 达成合作，推出 **Infor Industry AI 
 
 | 项 | 内容 |
 |---|---|
-| **时间** | **2026-10-16**（SeedOps 活动条目，转述客户侧动态） |
-| **客户** | **Relyans**，制造业，Lapeer, US，51–200 人；同月另有招聘质量工程师的节点 |
-| **项目** | 新 **Infor LN ERP**：经过数月开发、准备与培训后，完成**端到端业务流程模拟**（end-to-end business process simulation） |
-| **未披露** | 来源未给出 go-live 日期、模块范围与实施伙伴，不据此推断上线时间 |
-| **来源** | [SeedOps — Relyans Max activity（2026-10-16）](https://www.seedops.co/activities/relyans-max/max-successfully-completed-an-end-to-end-business-process-simulation-of-its-new-infor-ln-erp-system-after-months-of-development-preparation-and-training-4864005) |
+| **时间** | 端到端流程模拟：SeedOps 活动条目记 **2026-10-16**，客户原帖发布 **2026-10-19**（指向同一次模拟） |
+| **客户** | **Relyans Max**，汽车冷锻 / 冲压件制造商（服务 OEM 与 Tier-1），美国密歇根 Lapeer，51–200 人；项目代号 **Project Pegasus** |
+| **项目** | 新 **Infor LN ERP**：数月开发 / 准备 / 培训后完成端到端业务流程模拟，覆盖「客户需求 → 生产计划 → 制造 → 质量 → 库存 → 物流 → 发运」全流程；客户与供应商共同验证 EDI 集成，全部用户通过培训评估 |
+| **实施伙伴** | **TSnT**（客户原帖致谢，明确的 ERP implementation partner） |
+| **上线计划** | 原帖称正迈向「planned go-live on **November 1**」——这是截至 10-19 的计划；当前（11-30）是否如期切换，来源未更新，不据此断言已上线 |
+| **来源** | [SeedOps — Relyans Max activity（含客户原帖全文）](https://www.seedops.co/activities/relyans-max/max-successfully-completed-an-end-to-end-business-process-simulation-of-its-new-infor-ln-erp-system-after-months-of-development-preparation-and-training-4864005) |
 
-> 为什么值得记：端到端流程模拟通常是 go-live 前的验收节点，说明该项目已进入上线准备阶段；但具体切换日期仍需客户或实施方确认。
+> 为什么值得记：端到端流程模拟 + 全员培训评估通过，是 go-live 前的典型验收节点；11-01 为客户披露的计划日期，是否如期完成仍需后续来源确认。
 
 ### 2. Particle Measuring Systems（美国科罗拉多）— 以 Infor LN 替换 IFS ERP
 
