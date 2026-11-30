@@ -41,3 +41,6 @@ temp/
 # Custom
 assets/images/consultants/*.png
 !assets/images/consultants/example-logo.png
+
+# WorkBuddy data cache
+.workbuddy/data/
