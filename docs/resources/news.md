@@ -21,6 +21,8 @@ description: "追踪 Infor 及 CloudSuite 生态的 2026 年新闻、产品大�
 | 2026-07-01 | **CloudSuite 2026.07 GA** | 官方文档库版本号推进至 2026.07（接续 2026.04 / 2026.06）；Automotive 等行业版增强（销售计划需求分析工作台、AI 销售合同履约、CFO 运营支出管理） |
 | 2026-10-06 ~ 10-08 | **Infor Velocity Week 2026（Orlando）** | Infor 年度 AI 旗舰活动；同期发布 Industry AI 架构下一演进与 Velocity Suite 扩展（自适应 UX、新治理模型、更多 Industry AI Agents；GenAI Knowledge Hub GA；MCP 连接 limited availability） |
 | 2026-10 | **CloudSuite 2026.10（October 2026 发布）** | 主题"可执行的 AI"：LN 会话内 GenAI 提示管理、M3 H5 自然语言搜索、XtendM3 AI Review、Birst 仪表板自然语言生成、350+ 预置用例的 Infor IQ 语义层、各行业 Industry AI Agents 矩阵 |
+| 2026-10-16 | **Relyans Max 完成 Infor LN 端到端业务流程模拟**（美国密歇根 Lapeer） | 数月开发/准备/培训后完成模拟；来源为第三方活动聚合站（客户侧动态），未披露 go-live 日期（详见下文「海外 Infor LN 项目新线索」） |
+| 2026-10-20 | **Particle Measuring Systems 发布 Infor LN 集成工程师招聘** | 以 **Infor LN 替换 IFS ERP**；2026-10 起接口构建与测试，目标 **2027-07 Go-Live** + hypercare（Workday 验证的招聘信息，非官宣） |
 | 2026-10-27 | **AI That Moves Your Industry Forward** 产品数字发布会 | Velocity Suite 下一阶段 Industry AI 数字活动（美东 10:00，另有 10/29 场次）；同期推出 **Infor GenAI Public Knowledge Hub**（免费向所有多租户客户开放，无需 Velocity Suite 订阅） |
 | 2026-11-02 | **Gartner 发布 2026 云 ERP 魔力象限** | 《Magic Quadrant for Cloud ERP for Product-Centric Enterprises》（Tomas Kienast 等 5 人）；判断「agentic AI 成为主导创新」，并给出 2030 年 >50% 基础 ERP 任务由 AI 自主执行等预测 |
 | 2026-11-03 | **瓦努阿图政府签约 Infor** | 5 年 / VT878 million（约 AU$1,047 万）合同，部署 **Infor CloudSuite Public Sector** 替换使用 20+ 年的 SmartStream，覆盖财政/HR/薪资/预算/采购/资产 |
@@ -217,7 +219,40 @@ Infor 于芝加哥官宣与 Anthropic 达成合作，推出 **Infor Industry AI 
 3. **搜索引擎覆盖有限**：微信公众号内容未被完整索引，本页能覆盖到的是"网页端可检索 + 时间点明确"的部分。
 4. **采购多不公开**：这类项目以直接采购/单一来源为主，招标平台鲜有 Infor 中标公告；可查到的多为存量客户的运维与迁移续签。
 
+> 📱 **补充观察**：2026-11-17 凡泰 FinAIOS（Fino AI 实验室）与 11-13 zodioo 分别对 Infor × Anthropic 合作做了场景化解读，见下文「国内公众号如何解读 Infor AI」。这类内容不是客户签约新闻，但能反映国内生态把 Infor AI 翻译成业务语言的方式。
+
 > 如果你掌握未公开的 2026 中国区项目线索，欢迎按[资源提交规范](../submission-guide.md)提供来源，我们会补入本页。
+
+---
+
+## 🌍 海外 Infor LN 项目新线索（2026-10 ~ 11）
+
+> 以下两条**不是 Infor 官宣**，而是从客户侧动态聚合站与招聘信息中挖到的 LN 项目节点。时间线明确、来源可回溯，但项目范围与成效以官方 / 客户披露为准，引用时请保留「据第三方来源」口径。
+
+### 1. Relyans Max（美国密歇根州 Lapeer）— Infor LN 端到端流程模拟完成
+
+| 项 | 内容 |
+|---|---|
+| **时间** | **2026-10-16**（SeedOps 活动条目，转述客户侧动态） |
+| **客户** | **Relyans**，制造业，Lapeer, US，51–200 人；同月另有招聘质量工程师的节点 |
+| **项目** | 新 **Infor LN ERP**：经过数月开发、准备与培训后，完成**端到端业务流程模拟**（end-to-end business process simulation） |
+| **未披露** | 来源未给出 go-live 日期、模块范围与实施伙伴，不据此推断上线时间 |
+| **来源** | [SeedOps — Relyans Max activity（2026-10-16）](https://www.seedops.co/activities/relyans-max/max-successfully-completed-an-end-to-end-business-process-simulation-of-its-new-infor-ln-erp-system-after-months-of-development-preparation-and-training-4864005) |
+
+> 为什么值得记：端到端流程模拟通常是 go-live 前的验收节点，说明该项目已进入上线准备阶段；但具体切换日期仍需客户或实施方确认。
+
+### 2. Particle Measuring Systems（美国科罗拉多）— 以 Infor LN 替换 IFS ERP
+
+| 项 | 内容 |
+|---|---|
+| **时间** | 招聘信息发布于 **2026-10-20**（Workday 验证）；**2026-10 起**接口构建与测试，目标 **2027-07 Go-Live** 并进入 hypercare |
+| **客户** | Particle Measuring Systems（PMS），Niwot / Boulder, Colorado，美国 |
+| **项目** | 用 **Infor LN 替换 IFS ERP**；Infor 负责 LN 侧构建与测试，PMS 负责第三方侧配置 / 构建、测试环境、连通性与端到端测试 |
+| **集成面** | Salesforce（销售与服务，双向）、NoMuda MES（本地）、Modula 自动仓（本地）、贸易合规平台、税务引擎、电子发票与银行付款文件、Workday、ADP、UPS、FedEx、PayPal Braintree、软件许可服务 |
+| **技术口径** | JD 明确要求 REST API（OAuth / API key / payload / 错误处理）与文件接口（flat file / XML / SFTP）经验；**Infor ION 与 API Gateway 经验「especially valuable」**——与本站 [Infor OS](../by-product/infor-os.md) 的 ION 集成定位一致 |
+| **来源** | [JobRadar — Integration Engineer, ERP Implementation（2026-10-20）](https://jobradar.live/ilan/ac3c1b5a-6601-49d9-8473-70dc08784517) |
+
+> 口径提示：这是招聘信息而非项目官宣；但岗位描述里的时间线与集成清单足够具体，可作为「LN 替换存量 ERP」类项目的实施面参考。该 JD 为 6 个月合同，预期延长至 go-live 与 hypercare，亦侧面印证项目周期。
 
 ---
 
@@ -236,6 +271,22 @@ Infor 于芝加哥官宣与 Anthropic 达成合作，推出 **Infor Industry AI 
 | **Smiths News** | 报刊批发分销 / 英国 | Infor WMS（替代纸质拣选） | 仓库生产力提升 **+10%**，服务 22,000+ 零售商 |
 
 > 另在 Velocity Suite 客户故事中亦有：Team Air Distributing（信贷处理提速 90%）、Eagle Foods（需求预测准确率 +20–25%）、Coram（WMS + Velocity Suite 拣选提速 +15%）、White Castle（多事业部上云）、EVMWD（水务公共事业用流程挖掘 + AI 智能体）、Zahid Group（发票到现金效率）等。
+
+## 📱 国内公众号如何解读 Infor AI（2026-11）
+
+> 本轮（11 月下旬）检索**未发现新的国内客户签约 / 项目官宣**；可核实的新内容是两篇围绕 Infor × Anthropic 合作的场景化解读。它们不是客户案例，但能反映国内生态如何把官方公告翻译成业务语言。
+
+| 公众号 / 机构 | 日期 | 文章 | 观察 |
+|---|---|---|---|
+| 凡泰 FinAIOS / **Fino AI 实验室**（广东） | 2026-11-17 | [【AI案例分享】Infor与Anthropic合作，制造企业如何将AI引入到真实的应用场景？](https://mp.weixin.qq.com/s?__biz=MzcwNjAwNDE0Nw==&mid=2247483826&idx=1&sn=8510bdd9df37c85950b443c61215b05a&chksm=f56ae97005576776ec86fecef9f31c8ba023b22a1085f856d0f2e8e9c73e493a914b2ae67389#rd) | 原创拆解采购补单三步：① 查受影响订单（库存 + 供应 + 订单 + BOM，含「库存已分配给谁」）② 找替代供应商（分批供货、避免与原供应商重复采购）③ 写回系统（每次写入需明确批准，沿用 Infor 既有角色 / 站点权限并留操作记录）。可用性口径与官方一致：部分 Velocity Suite 客户、自备 Claude 许可、管理员启用连接器 |
+| zodioo（广州众谛） | 2026-11-13 | [智能体动一张单之前，先算它会牵连谁](https://www.zodioo.com/zh_TW/blog/3/erp-agent-impact-infor-anthropic-1113-995) | 强调「牵连分析」：聊天机器人回答「有没有货」，ERP 智能体回答「有货，但动了会影响 A 客户周四那单」；已在本站 [Claude 连接器专题](ln-ai-agents-mcp.md#claude-connector) 引用 |
+
+**共同的解读路径**：官方公告讲「连接器 + 治理」，国内公众号把它还原成一条业务链——缺料 → 影响范围 → 补货方案 → 获批写回。这与本站专题页的判断一致：价值不在「能对话」，而在「每次动单仍走 ERP 既有权限与审批」。
+
+- **同名干扰项**：中文检索还命中 `INFOR／亿富智能装备`（东莞研磨设备）与 `Informa／英富曼`（展会集团），均与 Infor 软件无关；部分 B2B 站群以「上海 Infor WMS 上线支持」为标题发布无客户名的软文，不收录。
+- **检索局限**：微信公众号正文未被搜索引擎完整索引，以上是本轮可回溯到原文的两篇；未检索到 ≠ 不存在。
+
+---
 
 ## 🤝 生态合作
 
@@ -271,5 +322,5 @@ Infor 是面向行业的云企业软件公司，由 **Koch** 全资持有；产�
 
 ---
 
-**最后更新**：2026-11-25
+**最后更新**：2026-11-30
 **维护者**：崔文远 Troy Cui

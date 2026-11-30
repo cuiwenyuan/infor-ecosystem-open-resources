@@ -167,6 +167,10 @@ description: "Infor 生态开放资源导航站首页，提供论坛、顾问公
   - **三角色端到端场景**：计划员排查风险订单（缺料/产能/人手）、客服确认交期（含跨客户占用影响）、采购员追 20 天延迟的牵连链（物料→生产单→子件→成品→客户交付）
   - **新增第 5 张 mermaid 时序图**（Claude → Infor MCP server → Industry AI 的读写链路）+ 角色感知 SSO、联合认证、Velocity Suite 定位等工程细节
   - 为被交叉引用的中文标题补显式锚点（`#mcp-impl` / `#auth-remains` / `#governance` / `#open-vs-control`），双站严格构建 0 断链
+- 🌍 **行业动态页补入 3 条新线索**（`resources/news.md`）
+  - **海外 LN 项目**（据第三方来源，非 Infor 官宣）：Relyans Max 于 2026-10-16 完成 Infor LN 端到端业务流程模拟（美国密歇根 Lapeer，来源未披露 go-live 日期）；Particle Measuring Systems 以 **LN 替换 IFS ERP**，2026-10 起接口构建、目标 **2027-07 Go-Live**（Workday 验证的招聘信息，含 Salesforce / MES / 自动仓等 12 类集成）
+  - **国内公众号观察**（非客户签约新闻）：凡泰 FinAIOS / Fino AI 实验室 11-17 原创拆解「查受影响订单 → 找替代供应商 → 获批写回」采购补单三步；zodioo 11-13「牵连分析」视角。本轮未发现新的国内客户签约官宣
+  - 主时间线补 10-16 / 10-20 两行，新增「🌍 海外 Infor LN 项目新线索」与「📱 国内公众号如何解读 Infor AI」两节
 
 #### 2026-11-25
 - 🤝 **同步 Infor × Anthropic 重磅合作「Infor Industry AI for Claude」（2026-11-12 芝加哥官宣）**至四个页面
