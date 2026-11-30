@@ -6,6 +6,9 @@
 - **深化专题页 Claude 连接器章节**（`resources/ln-ai-agents-mcp.md`）：依据 Infor 官方连接器产品页与官方博客，把「后续动态」扩写为 4 小节（与本页既有口径逐条对照表、三角色端到端场景、Claude→MCP server→Industry AI 读写时序图、定位与边界）；来源清单增至 15 条
 - **锚点修复**：为被交叉引用的 4 个中文标题补显式锚点（`#mcp-impl` / `#auth-remains` / `#governance` / `#open-vs-control`），避免 MkDocs 中文标题 slug 压扁导致断链；双站 `--strict` 构建 0 断链
 - **行业动态页（`resources/news.md`）补入 2 条海外 LN 项目线索 + 国内公众号观察**：Relyans Max（Project Pegasus / 实施伙伴 TSnT / 客户原帖披露计划 2026-11-01 go-live，是否如期待确认）、Particle Measuring Systems（2026-10-20 招聘信息：以 LN 替换 IFS ERP，目标 2027-07 上线，含 12 类第三方集成），均标注第三方来源 / 非官宣口径；新增「🌍 海外 Infor LN 项目新线索」「📱 国内公众号如何解读 Infor AI」两节，收录凡泰 FinAIOS / Fino AI 实验室 11-17 与 zodioo 11-13 的场景解读，明确非客户签约新闻；主时间线补 10-16 / 10-20 两行
+- **新增「存量客户持续投入：三花控股集团与格力电器」节**（`resources/news.md`）
+  - 三花：收录 4 条独立来源（萧山人才网 2026-11-07 招 Infor LN ERP 开发实施专家〔LSOA/BDF、30–40k〕、机电之家招聘 2026-09-19 招 INFOR LN 实施顾问〔高级〕〔Factory Track / WMS 集成、墨西哥/东南亚驻场 3–6 个月〕、猎聘墨西哥 Infor LN 10.8 系统管理员〔OA/WMS/MES/财务集成、4GL/Baan、ION〕、三花官网北美 WMS 2024-01-01 上线且「与 Infor LN 相衔接」），标注招聘信息 ≠ 项目官宣；明确区分三花控股集团（Infor LN，墨西哥海外基地）与三花智控 002050（用友 U9C ERP）主体口径，避免混写
+  - 格力：收录 4 条来源（Infor 中国公众号 2023-08-18 发布的华南峰会速览，客户代表吴志伟原话「格力电工 ERP 试点项目在 Infor LN 10.7 新环境下实施」含 7 模块与电工 4 地标准化；格力电工官网四大生产基地〔珠海/马鞍山/眉山/南京〕交叉印证「4 地」；BeBee 巴西 Manaus 格力子公司招 Infor LN CE 专家的搜索快照〔页面已过期，谨慎引用〕；Baan 历史客户名单的第三方叙述）。明确试点范围仅限全资子公司格力电工、2023 年历史存量证据非 2026 新动态，不写成全集团上线
 
 ## 2026-11-25
 - **同步 Infor × Anthropic 合作「Infor Industry AI for Claude」（2026-11-12 官宣）**：专题页（`ln-ai-agents-mcp.md`）新增「后续动态：Claude 连接器」章节（`#claude-connector` 锚点），行业动态 / 版本动态 / Infor OS 页同步更新，含首批 3 角色（生产计划员 / 采购员 / 客服代表）、MCP 双向读写、逐次批准治理、Velocity Suite 定位，以及「官方未点名 LN、公开配置指南以 M3 为例」的中立口径；术语表与来源清单同步扩充
