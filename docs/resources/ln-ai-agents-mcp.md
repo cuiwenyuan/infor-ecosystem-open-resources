@@ -47,7 +47,7 @@ Infor 没有去「造更多小智能体」，而是把底层 **LN 6,000+ 业务 
 
 **MCP（Model Context Protocol，模型上下文协议）** 是由 Anthropic 于 2024 年底提出、2025 年 12 月捐给 Linux 基金会 Agentic AI Foundation（AAIF）的开放标准。它解决的核心问题只有一个：**让 AI 智能体以统一、结构化、可审计的方式调用「工具和数据」**，而不必为每个系统写一套定制集成。业界常把它概括为「AI 世界的 USB-C」。
 
-### Infor 的 MCP 实现
+### Infor 的 MCP 实现 { #mcp-impl }
 
 Infor 自 2026.04（Agentic Orchestrator 增强版，limited availability）起引入原生 **MCP server 集成**。其架构有两层含义：
 
@@ -83,7 +83,7 @@ graph TB
 
 这意味着：过去要接 LN 的某个业务动作，开发团队得为每个 agent 单独写连接器；现在只要 LN 的 OData API 被 MCP 暴露，任何符合 MCP 规范的智能体都能「发现并调用」，且复用同一套治理。
 
-### 关键安全前提：既有授权策略继续生效
+### 关键安全前提：既有授权策略继续生效 { #auth-remains }
 
 无论是 MCP 还是 A2A，Infor 反复强调同一句话：**既有的 API 授权与安全策略继续管理访问（existing API authorizations and security policies continue to govern access）**。在汽车场景中，「访问控制权仍留在 ERP 手中（access control stays with the ERP）」——一个 agent 能触达什么，由 LN 既有的 API 权限决定，而非由 agent 自己决定。
 
@@ -190,7 +190,7 @@ graph LR
 
 ---
 
-## 🛡️ 治理与安全（Governed by default）
+## 🛡️ 治理与安全（Governed by default） { #governance }
 
 Infor 把「治理、风险与合规内建到核心」作为 Velocity Suite 的差异化卖点。落到 LN 智能体架构上，有几个关键机制：
 
@@ -261,7 +261,7 @@ sequenceDiagram
 
 ---
 
-## 🌐 行业观察：开放 vs 控制（Infor vs SAP）
+## 🌐 行业观察：开放 vs 控制（Infor vs SAP） { #open-vs-control }
 
 行业媒体 [WorkAI.tv](https://workai.tv/?p=10060) 把这两个数字放到更大的竞争格局里解读：Infor 正把自己定位为 **SAP 日益「受控」AI 架构的开放替代**。
 
@@ -275,19 +275,64 @@ sequenceDiagram
 
 ## 📣 后续动态：Infor × Anthropic 的 Claude 连接器（2026-11-12） { #claude-connector }
 
-专题页上线同日（11-12），Infor 在芝加哥官宣与 Anthropic 达成合作，推出 **Infor Industry AI for Claude**——本页所述「MCP 单一受治理接口」路线的**首个旗舰级双向落地**：
+专题页上线同日（11-12），Infor 在芝加哥官宣与 Anthropic 达成合作，推出 **Infor Industry AI for Claude**（插件 + 连接器）。官方的一句话定位是：**「Claude 提供推理与对话体验，Infor 提供背后的行业智能」**——这正是本页所述「MCP 单一受治理接口」路线的**首个旗舰级双向落地**。
 
-- **形态**：插件 + 连接器，基于开放 MCP 标准。经 **Infor MCP server** 把运营数据接入 Claude，用户批准后动作写回 Infor——正是本页「读 / 写分治」架构的产品化呈现。
-- **首批 3 个角色**：生产计划员（排查风险生产订单：缺料 / 产能 / 人手）、采购员（延迟收货影响分析 + 替代供应商 / 加急采购单）、客服代表（通话中查库存 / 仓库位置 / 生产方案，确认交期）。
-- **获批动作**：创建采购单、为紧急订单重新分配库存、意外停机后调整产线、发运订单、更新 PO 等。**每次变更都需用户明确批准**（逐次批准，非一次性授权）。
-- **治理**：单点登录 + 沿用 Infor 既有角色权限；连接器识别用户身份 / 角色 / 站点；操作**记录在 Infor**——审计轨迹在系统内，而非聊天记录。与上文「关键安全前提：既有授权策略继续生效」完全同构。
+### 与本页既有口径的逐条对照
+
+连接器不是新架构，而是把本页前面各节讲过的机制，第一次打包成了面向终端用户的产品：
+
+| 本页既有口径 | Claude 连接器的对应落地 |
+|------|------|
+| [Infor 的 MCP 实现](#mcp-impl)：原生 MCP server + ION API Gateway | 连接器经 **Infor MCP server** 双向工作：把运营数据接入 Claude，把获批动作写回 Infor（产品页原文「bi-directional read and write-back」） |
+| [技术深潜：读 / 写分治](#tech-dive)（OData 读 / BOD 写） | 读写交互均受「用例 + 用户权限」约束，动作包括：创建客户订单、释放采购单、发料到生产、发运订单、库存与人工交易 |
+| [关键安全前提：既有授权策略继续生效](#auth-remains) | 单点登录 + **沿用 Infor 既有角色权限**；连接器识别用户身份 / 角色 / 站点；操作**记录在 Infor**——审计轨迹在系统内，而非聊天记录 |
+| [治理：Supervisor 人在环](#governance)（Planners stay in control） | 官方博客原话换成同一意思的另一句：**「Agents do the legwork. People make the calls.」**——每次变更逐次批准（per-change approval），可能影响其他订单 / 客户时回到用户审批 |
+| [语义层：Infor IQ 补字段翻译](#tech-dive)（CUNO / ITNO 等谁来翻译） | Infor 给 Claude 注入制造业上下文：item / SKU / product 被理解为同一事物；SKU、BOM、生产订单、ATP、站点规则进入对话；**上下文全公司配置一次**，而非逐用户教学 |
+| [行业观察：开放 vs 控制](#open-vs-control) | 「在哪对话」的选择权（Claude 或 Infor 角色工作台，可同一天混用）留给客户；治理与审计仍收在 Infor 手里 |
+
+### 三个角色的端到端场景
+
+官方博客按三个角色各给了一条完整工作流——与本页「汽车缺料检查」例子同构，区别只是主角从「本页的 domain agent」换成了「Claude 经 MCP server 调用同一套行业技能（specialist skills）」：
+
+1. **生产计划员**：「哪些生产订单有风险，我能做什么？」Claude 排查在制订单，判断风险来自缺料 / 产能 / 人手；缺料时查已发料、可用量与在途采购单能否赶上；产能受限则找替代方案；确实无解时建议重排并触发客服告警——**从「发现问题」走到「解决问题」**。
+2. **客服代表**：客户在线上要求加急。查各仓成品库存、扣除已分配给其他客户的量、评估能否安全重分配；必要时（获批后）创建生产订单并评估所需物料与产能；若承诺日期做不到，**如实说明并给出最佳替代**，而非硬造一个不现实的计划。
+3. **采购员**：供应商说采购单延迟 20 天。真正的问题不是「我的 PO 在哪」，而是「这会砸到哪些生产与客户订单」——Claude 沿**物料 → 生产订单 → 子件 → 成品 → 客户交付**追牵连关系，评估替代料 / 替代供应商，并建议「为当前需求下加急采购单、原单保留覆盖其余需求」这类组合动作。
+
+> 中文解读（[zodioo](https://www.zodioo.com/zh_TW/blog/3/erp-agent-impact-infor-anthropic-1113-995)）把这组场景的分界线点得很准：**聊天机器人回答「有没有货」；ERP 智能体回答「有货，但动了会影响 A 客户周四那一单，你要不要动」**——先把牵连关系摊开，再挑改动最小的路。
+
+### 一次对话内的完整链路
+
+```mermaid
+sequenceDiagram
+    participant U as 用户（计划员/采购员/客服）
+    participant C as Claude（推理与对话）
+    participant M as Infor MCP Server
+    participant I as Infor Industry AI / CloudSuite
+
+    U->>C: 自然语言提问（订单为何有风险？）
+    C->>M: 经 MCP 调用读工具
+    M->>I: 以用户身份读取（受既有权限约束）
+    I-->>C: 实时运营数据（库存/BOM/产能/ATP）
+    C->>U: 诊断 + 建议下一步
+    U->>C: 明确批准该动作（逐次批准）
+    C->>M: 调用写工具
+    M->>I: 执行变更（创建/更新订单等）
+    I-->>U: 操作记录在 Infor（审计在系统内）
+```
+
+连接器产品页补充的两个工程细节值得注意：
+
+- **角色感知 SSO + 起始视图**：登录一次，Claude 即知道用户的角色、站点、权限与 entitlement；起始页是按角色建模的「待关注」清单 + 建议问题——直接照搬 Infor 角色工作台的信息架构。
+- **认证与开放**：连接器由 Infor 与 Anthropic **联合认证（certified）**；因基于 MCP（经 Velocity Suite），官方称 Claude 可跨 Infor、Salesforce、Shopify 等系统工作——这正是 MCP「AI 世界的 USB-C」定位的消费端佐证。
+
+### 定位与边界
+
+- **Velocity Suite 仍是基础**：官方博客明确 Claude 连接器**不取代** Velocity Suite 的行业智能、治理、本体（ontology）、精准性与行业用例；GenAI Assistant 与角色工作台继续可用。
 - **战略口径**：Claude 成为 Infor 产品交互的**首选 AI 助手**，Claude 模型成为 Industry AI 解决方案的**首选模型**。
-- **可用性**：仅向**部分 Velocity Suite 客户**开放；客户需自备 Claude 许可（Claude Team / Enterprise 计划须 Owner 先启用连接器），由管理员激活 Infor connector；Infor 表示将逐步增加角色、技能与应用。
-- **定位**：官方博客明确 **Velocity Suite 仍是基础**（治理、本体、精准性与行业用例），Claude 连接器是「客户已经在用 Claude」的补充入口，**不取代** GenAI Assistant 与角色工作台。
+- **可用性**：仅向**部分 Velocity Suite 客户**开放；客户需自备 Claude 许可（Claude Team / Enterprise 计划须 Owner 先启用连接器），由管理员激活 Infor connector；Infor 表示将逐步增加角色、技能与应用；官方配套网络研讨定于 **2026-12-03**（美东 11:00）。
+- **易混淆项**：Anthropic 侧另有独立的 **Claude for Manufacturing**（自带 skills 与连接器），与 Infor Industry AI for Claude **不是同一产品**，评估时勿混为一谈。
 
-> ⚠️ **LN 用户口径**：官方公告面向「制造业运营」，**未点名 LN**；第三方解读指出公开配置指南以 **M3** 为例。本页 2026.10 的 MCP 架构口径（LN 读走 OData REST / 写走 ION BOD）仍然适用，但连接器在 LN 租户的实际可用性请逐租户确认。另：Claude 许可费用由客户自付，不在 ERP 许可内。
-
-与「行业观察」一节的呼应：这次合作把 Infor「let your agents talk to ours」的开放姿态落成了具体产品——「在哪对话」的选择权（Infor 工作台或 Claude）留给客户，而治理与审计仍收在 Infor 手里。
+> ⚠️ **LN 用户口径**：官方公告面向「制造业运营」，**未点名 LN**；第三方解读指出公开配置指南以 **M3** 为例。本页 2026.10 的 MCP 架构口径（LN 读走 OData REST / 写走 ION BOD）仍然适用，但连接器在 LN 租户的实际可用性请逐租户确认。另：Claude 许可费用由客户自付，不在 ERP 许可内；无客户成效或规模数据公布。
 
 ---
 
@@ -327,7 +372,9 @@ sequenceDiagram
 - [WorkAI.tv — How open ERP APIs and data speed up agentic AI integration](https://workai.tv/?p=10060)（Infor vs SAP 开放 / 控制格局）
 - [Pexon — Infor LN integration for AI agents: which interface reads, which one writes](https://pexon.com/connectors/infor)（读 / 写接口分治、MCP server limited availability 现实、6 个前置问题）
 - [Infor 官方新闻稿 — Infor and Anthropic Announce Partnership（2026-11-12）](https://www.infor.com/en-au/news/infor-and-anthropic-announce-partnership)（Claude 连接器、首批 3 角色、治理与可用性）
-- [Infor 官方博客 — From insight to action: Bringing Claude into the operations that run manufacturing](https://www.infor.com/en-au/blog/claude-in-manufacturing-operations)（读写交互边界、Velocity Suite 定位、Agentic Enterprise 愿景）
+- [Infor 官方博客 — From insight to action: Bringing Claude into the operations that run manufacturing](https://www.infor.com/en-au/blog/claude-in-manufacturing-operations)（三角色工作流细节、读写动作清单、Velocity Suite 定位、Agentic Enterprise 愿景）
+- [Infor Claude 连接器产品页](https://www.infor.com/platform/enterprise-ai/claude-connector)（双向读写、角色感知 SSO 与起始视图、联合认证、12-03 网络研讨）
+- [zodioo — 智能體動一張單之前，先算它會牽連誰（2026-11-13）](https://www.zodioo.com/zh_TW/blog/3/erp-agent-impact-infor-anthropic-1113-995)（中文深度解读：牵连分析视角、公开配置指南以 M3 为例）
 - [Infor Community — October 2026 Release（Distribution）](https://community.infor.com/releases/october2026/distribution)（启用步骤权威入口）
 - [perform.digital / inferenceloops.com / luwai.fr / aiwiki.ai](https://perform.digital/blogs/agent2agent-internet-of-agents)（A2A 协议背景、MCP vs A2A 关系、Linux 基金会治理）
 

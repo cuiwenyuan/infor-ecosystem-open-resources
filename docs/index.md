@@ -161,6 +161,13 @@ description: "Infor 生态开放资源导航站首页，提供论坛、顾问公
 
 ### 📅 项目动态
 
+#### 2026-11-30
+- 📖 **深化「Infor LN AI 智能体架构」专题页的 Claude 连接器章节**（`resources/ln-ai-agents-mcp.md`）：基于 Infor 官方连接器产品页与官方博客，将 11-25 新增的「后续动态」扩写为四个小节
+  - **逐条对照表**：把连接器落到本页既有 6 个口径（MCP server / 读写分治 / 既有授权 / Supervisor 人在环 / Infor IQ 语义层 / 开放 vs 控制），逐项标出产品化对应
+  - **三角色端到端场景**：计划员排查风险订单（缺料/产能/人手）、客服确认交期（含跨客户占用影响）、采购员追 20 天延迟的牵连链（物料→生产单→子件→成品→客户交付）
+  - **新增第 5 张 mermaid 时序图**（Claude → Infor MCP server → Industry AI 的读写链路）+ 角色感知 SSO、联合认证、Velocity Suite 定位等工程细节
+  - 为被交叉引用的中文标题补显式锚点（`#mcp-impl` / `#auth-remains` / `#governance` / `#open-vs-control`），双站严格构建 0 断链
+
 #### 2026-11-25
 - 🤝 **同步 Infor × Anthropic 重磅合作「Infor Industry AI for Claude」（2026-11-12 芝加哥官宣）**至四个页面
   - `resources/ln-ai-agents-mcp.md`：新增「后续动态：Claude 连接器」章节（基于 MCP 的双向连接器、首批 3 角色、逐次批准治理、Velocity Suite 定位、LN 口径提示），术语表与来源清单同步更新
