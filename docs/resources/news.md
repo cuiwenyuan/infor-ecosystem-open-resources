@@ -30,6 +30,13 @@ description: "追踪 Infor 及 CloudSuite 生态的 2026 年新闻、产品大�
 | 2026-11-05 | **Agentic Enterprise** 网络研讨 | 面向公共部门与服务组织的 AI & 自动化路线图研讨（美东 11:00，1 小时），展示 Infor **AI Adoption Hub**（为客户生成定制化 AI 路线图） |
 | 2026-11-06 | **Infor 官宣连续第 6 年入选 Gartner 云 ERP 领导者** | 2026 MQ 基于「执行力 × 愿景完整性」评选；同期 2026 Critical Capabilities 报告中 Infor 在 **2 个 Use Cases 得分最高**；Microsoft 同日官宣入选同一象限 |
 | 2026-11-12 | **Infor × Anthropic 合作：Infor Industry AI for Claude** | 芝加哥官宣；基于开放 **MCP** 的双向连接器（读 Infor 数据 + 执行逐次获批动作），首批面向生产计划员 / 采购员 / 客服代表三类角色；Claude 被指定为 Infor 产品首选 AI 助手、Claude 模型为 Industry AI 首选模型；仅对部分 **Velocity Suite** 客户开放，需自备 Claude 许可（详见下文速览第五节） |
+| 2026-11-17 | **Infor × Wholesail 官宣**（ERP Today 12-02 报道） | Lighthouse 实时贸易信用交换接入 CloudSuite Distribution，覆盖 34.7 万家企业 / 450 亿美元年贸易额，最快 30 天上线（生态合作，非客户签约） |
+| 2026-12-01 | **Suppli × Infor CloudSuite Distribution 集成上线** | Business Wire 发布：AI 原生应收平台经 Infor Marketplace 认证，代理式执行催收 / 付款 / 现金核销（生态集成，非客户签约） |
+| 2026-12-03 | **Sparrows Group 将 HxGN EAM（原 Infor EAM）迁云** | Progressive TSL 联合新闻稿：本地部署迁至多租户云 + **Infor OS**，支持 400+ 用户，2015 年起合作（存量客户迁移，非新签） |
+| 2026-12-04 | **Oglaend System 官方案例（SeedOps 活动记）** | Hilti 集团旗下挪威公司，12 周上线 Velocity Suite，约 85% 订单直通、年省 1000+ 小时；官方页未标日期 |
+| 2026-12-09 | **Eagle Foods AI 需求预测案例公开发表** | Business Insider 报道 + Infor 官方案例页：Velocity Suite 自调优模型覆盖 3 个事业部，预测准确率提升 **20–25%**，最快 1 个月见效 |
+| 2026-12-14 ~ 12-20 | **沈阳中外运物流「2027年INFOR系统新功能升级采购项目」结果公告** | 中国外运系存量 **Infor WMS** 采购 3 年期新功能开发服务，中选雁展科技（深圳）有限公司；12-21 ~ 12-25 同主体再发 3 年期 infor 运维服务结果公告（详见下文第五节） |
+| 2026-12-17 | **Nagarro 与 Infor 扩大北美战略合作** | 亚特兰大官方新闻稿：授权 source / co-sell / deliver，覆盖 M3 / WMS / EPM / Factory Track / Mongoose / Optiva（生态合作，非客户签约） |
 | 2026（全年） | **IBM i ERP 组合现代化** | XA / LX / System21 现代化路线图落地：IBM i 7.6 支持、REST API、System i Workspace Liberty 浏览器 UI（Q3 2026）；经 Multi-Tenant Infor OS + ION/BOD 的混合现代化路径（无需全量云迁移） |
 
 ---
@@ -212,9 +219,9 @@ Infor 于芝加哥官宣与 Anthropic 达成合作，推出 **Infor Industry AI 
 - **云部署的数据驻留约束**：Infor CloudSuite 为 AWS 多租户云，官方口径为 10 个 AWS Region、27 个可用区，**不含中国大陆 Region**。因此中国实体的财务与员工数据落在境外，属 PIPL 下的数据出境场景；涉及 CIIO 或敏感个人信息时需单独评估。这也是中国区大量项目仍以**本地部署 / 混合架构 / 单点产品（WMS、FT、BI）**切入的现实原因。
   - 参考（第三方合规解读，非 Infor 官方口径）：[21YunBox](https://www.21cloudbox.com/support/infor-cloudsuite-china.html)
 
-### 五、存量客户持续投入：三花控股集团与格力电器（Infor LN）
+### 五、存量客户持续投入：三花控股集团、格力电器与沈阳中外运物流（Infor LN / WMS）
 
-> 前面四节记录的是「新签 / 新启动」；还有一类同样值得记录——**存量大客户的持续建设**。三花控股集团是典型案例：没有新的签约官宣，但多条独立的招聘信息与客户官网材料足以还原一条 LN 深度使用、并向海外基地推广的证据链。以下均来自招聘平台与公开报道，**不是项目官宣**。
+> 前面四节记录的是「新签 / 新启动」；还有一类同样值得记录——**存量大客户的持续建设**。三花控股集团、格力电器与沈阳中外运物流都没有新的签约官宣，但通过招聘信息、客户本人分享、招采公告三类独立材料，足以还原 Infor LN / WMS 在存量客户中的持续投入。以下条目**均非新签官宣**，各自来源与口径见表。
 
 | 时间（页面标注） | 来源 | 岗位 / 事项 | 可核实的关键信息 |
 |---|---|---|---|
@@ -247,14 +254,30 @@ Infor 于芝加哥官宣与 Anthropic 达成合作，推出 **Infor Industry AI 
 - **与三花的对照价值**：三花是墨西哥基地的 LN 10.8 存量运维，格力是电工板块的 LN 10.7 试点 + 巴西 LN CE（云版）招聘快照（2026-08 两条岗位交叉印证，已下线，仅作辅助旁证）。两者共同说明，国内大型制造集团的 LN 使用往往集中在**特定事业部与海外基地**，而非全集团统一上线——「新签数量」并不能代表存量规模。
 - **时间口径**：格力这条分享发生于 2023 年，是**历史存量证据**，不是 2026 年新动态；截至 2026-11-30，未检索到格力或 Infor 对该项目后续升级 / 全面推广的正式官宣。
 
+---
+
+#### 沈阳中外运物流有限公司（Infor WMS，2026-12 招采公告）
+
+> 与三花（招聘证据）、格力（客户峰会分享）不同，这条来自**国内招采平台的公开采购公告**——是近三轮「国内客户项目」检索中首次找到的可核实国内硬线索，也印证了存量 Infor WMS 的持续升级与运维投入。
+
+| 时间 | 来源 | 项目名称 | 可核实的关键信息 |
+|---|---|---|---|
+| **2026-12-14 询比公告**<br>**12-17 候选公示**<br>**12-20 结果公告** | [物流招标网 — 询比公告](https://www.yunshuzhaobiao.com/news-dcfed52b767f512f1e8e0ac00cef4da2)｜[招标网 — 结果公告](https://liaoning.zhaobiao.cn/succeed_v_b7ae9905dac2ceef4a6b6be98a59987a.html)｜[爱企查招投标列表](https://aiqicha.baidu.com/tenderbidding/detail?dataId=6e85afd80f75f723976cfac6284d467870b67adf&pid=31881723026310) | **2027年INFOR系统新功能升级采购项目** | 采购人 **沈阳中外运物流有限公司**（中国外运 / 招商局系）；中选人 **雁展科技（深圳）有限公司**（由爱企查补全）；**服务期 3 年**，采购范围「INFOR系统新功能升级采购项目」，明细「开发服务 1 人/天」，企业自筹 |
+| **2026-12-21 询比公告**<br>**12-24 候选公示**<br>**12-25 结果公告** | [物流招标网](https://www.yunshuzhaobiao.com/news-3c0c4ccedfda64e129b69882d8b49b35) | **2027年信息部infor运维服务采购项目** | 同一采购人，**服务期 3 年**，采购范围「Infor运维采购项目」，明细「运维服务 1 人/天」，与升级单形成 2027 年配套投入；结果公告未披露中选人及金额 |
+| **2024-05-24**（系统归属坐实） | [采购公告（zcwzc.com/bid-info/220607）](https://zcwzc.com/bid-info/220607) | Infor系统开发服务采购项目 | 明确写「负责甲方对于 **中外运供应链 WMS 系统服务平台** 的需求开发与变更」「负责外运股份报表的维护、开发」；另有公开 WMS 资料称「历经四代更迭，蜕变为 Infor 系统」「中外运 Infor 管理系统助力沈阳中外运物流有限公司」，涉轮胎 EDI / 库位 / PDA / RF |
+
+> ⚠️ **口径提示**：这是**存量 Infor WMS 的新功能升级与运维采购**，不是新签 ERP 或新的 LN 项目；招采平台部分字段脱敏、金额未公开，中选人由第三方工商数据补全。两单均为 3 年期「按人天计价」，反映系统仍在持续维护与功能扩展。
+
+- **为什么值得记**：此前中国区「为什么公开信息这么少」判断「招标平台鲜有 Infor 中标公告」，12 月这两单是例外——说明通过**招采平台 + 采购主体历史公告**交叉核对，可以挖到公众号与官方新闻室之外的国内存量项目线索。三家客户并列也呈现了不同的证据形态：三花（招聘链）、格力（客户分享）、中外运物流（招采公告）。
+
 ### 六、为什么公开信息这么少
 
 1. **官方渠道缺位**：`infor.cn` 无本地新闻/案例栏目，客户故事清一色为 Bozeman Health、Combilift 等海外案例。
 2. **官宣主体在伙伴**：中国区客户动态基本由拓创数信、润数科技、得宝易等伙伴发布，客户自身极少披露 ERP 选型。
 3. **搜索引擎覆盖有限**：微信公众号内容未被完整索引，本页能覆盖到的是"网页端可检索 + 时间点明确"的部分。
-4. **采购多不公开**：这类项目以直接采购/单一来源为主，招标平台鲜有 Infor 中标公告；可查到的多为存量客户的运维与迁移续签。
+4. **采购多不公开**：这类项目以直接采购 / 单一来源为主，招标平台鲜有 Infor 中标公告；可查到的多为存量客户的运维与迁移续签。**2026-12 出现例外**：沈阳中外运物流连发「INFOR 系统新功能升级」与「信息部 infor 运维服务」两单，均以 3 年期按人天计价，见上文第五节。
 
-> 📱 **补充观察**：2026-11-17 凡泰 FinAIOS（Fino AI 实验室）与 11-13 zodioo 分别对 Infor × Anthropic 合作做了场景化解读，见下文「国内公众号如何解读 Infor AI」。这类内容不是客户签约新闻，但能反映国内生态把 Infor AI 翻译成业务语言的方式。
+> 📱 **补充观察**：2026-11-17 凡泰 FinAIOS（Fino AI 实验室）与 11-13 zodioo 分别对 Infor × Anthropic 合作做了场景化解读，见下文「国内公众号如何解读 Infor AI」。这类内容不是客户签约新闻，但能反映国内生态把 Infor AI 翻译成业务语言的方式。2026-12 三轮近 30 天检索（11-15 ~ 12-30）仍未在微信公众号发现新的国内客户签约 / 启动 / 上线文章，但通过**招采平台**挖到了沈阳中外运物流两单硬线索。
 
 > 如果你掌握未公开的 2026 中国区项目线索，欢迎按[资源提交规范](../submission-guide.md)提供来源，我们会补入本页。
 
@@ -292,6 +315,34 @@ Infor 于芝加哥官宣与 Anthropic 达成合作，推出 **Infor Industry AI 
 
 ---
 
+## 🌎 2026 年 12 月全球客户案例与生态动态（近 30 天）
+
+> 2026-11-30 ~ 12-30 窗口内可核实的海外 Infor 客户案例、存量迁移与生态合作。按用户检索口径逐条列出标题、日期、来源、链接、客户/项目、新闻类型、一句话摘要与可核实性；**生态集成 / 合作均非新客户签约**。国内侧对应的 2 条招采公告见上文第五节「沈阳中外运物流」。
+
+| # | 标题 | 发布日期 | 来源 / 链接 | 客户 / 项目 | 类型 | 一句话摘要 | 可核实性 |
+|---|---|---|---|---|---|---|---|
+| 1 | Sparrows Group Engages Progressive TSL to Transition Asset Management to the Cloud | **2026-12-03**（页面 Updated） | [Progressive TSL 联合新闻稿](https://progressive-tsl.com/press-release-sparrows-group-engages-progressive/) | **Sparrows Group**；伙伴 Progressive TSL | 客户项目迁移（存量，非新签） | 将 2015 年起使用的本地 **HxGN EAM（原 Infor EAM）** 迁至多租户云 + **Infor OS**，支持 400+ 用户，含客户、Progressive 与 Infor UK&I 高管引语 | ✅ **高**（联合新闻稿，日期为页面明确标注） |
+| 2 | 汉堡助手背后的公司如何用 AI 补货（How the company behind Hamburger Helper is using AI to help it stock America's shelves） | **2026-12-09** | [Business Insider 台湾中文全文转载](https://www.businessinsider.tw/article/10818)｜[Infor 官方案例页](https://www.infor.com/apac/customer-stories/eagle-foods-forecasting) | **Eagle Foods**（Hamburger Helper 母公司） | 客户案例 / AI 项目进展 | 用 Infor Velocity Suite 自调优预测模型覆盖 3 个事业部，预测准确率提升 **20–25%**、最快 1 个月见效，后续扩至库存与路径优化 | ✅ **高**（官方页 + 可读原文双证；12-11 检索时仅有 AI 二手转述，本轮升级） |
+| 3 | A faster, standardized operation with Infor Velocity Suite at Oglaend System | 官方页无日期；SeedOps 活动聚合记 **12-04** | [Infor 官方案例页](https://www.infor.com/customer-stories/oglaend-system-faster-standardized-operations)｜[Infor 官方深度博客](https://www.infor.com/nordics/blog/oglaend-system-intelligent-operations-infor-velocity-suite) | **Oglaend System**（Hilti 集团旗下，挪威） | 客户案例 / 成效 | 12 周上线 Velocity Suite，挪威约 **85% 订单直通**、年省 1000+ 小时；物料 / BOM 创建从 3–4 天降至约 30 分钟 | ✅ 内容高 / ⚠️ 日期仅第三方聚合标注，官方页未标日期 |
+| 4 | Infor and Wholesail Bring Peer Payment Data to Distribution Credit Teams | 官宣 **2026-11-17**；[ERP Today 报道 12-02](https://erp.today/infor-and-wholesail-bring-peer-payment-data-to-distribution-credit-teams) | [Business Wire 官方稿](https://www.businesswire.com/news/home/20261117571599/en/Infor-and-Wholesail-Bring-Real-Time-Credit-Intelligence-to-HVAC-Electrical-and-Building-Materials-Distributors)｜ERP Today | Infor × Wholesail（提及 Midwest Wheel、Porter Pipe & Supply） | 生态合作 / 能力上线（**非客户签约**） | Lighthouse 实时贸易信用交换接入 CloudSuite Distribution，覆盖 34.7 万家企业、450 亿美元年贸易额，最快 30 天上线 | ✅ **高**（官方稿 + 行业媒体 + Infor 官方博客三源互证） |
+| 5 | Suppli Brings Autonomous AR Execution to Infor CloudSuite Distribution | **2026-12-01** | [Business Wire（雅虎财经转载）](https://finance.yahoo.com/technology/ai/articles/suppli-brings-autonomous-ar-execution-130900627.html)｜[中文转载](https://pro.edgex.exchange/zh-MY/news/article/suppli-autonomous-ar-infor-csd) | Infor CSD × Suppli | 生态集成上线（**非客户签约**） | AI 原生应收平台经 Infor Marketplace 认证，代理式执行催收 / 付款 / 现金核销；Suppli 管理超 100 亿美元 AR、客户 DSO 平均降 32% | ✅ **高** |
+| 6 | Nagarro and Infor partner to drive industry-curated ERP transformation across North America | **2026-12-17** | [Nagarro 官方新闻稿](https://www.nagarro.com/en/news-press-release/nagarro-and-infor-partner-to-drive-industry-curated-erp-transformation-across-north-america) | Infor × Nagarro | 生态合作（**非客户签约**） | 扩大北美战略合作，授权 source / co-sell / deliver，覆盖 M3 / WMS / EPM / Factory Track / Mongoose / Optiva；未点名具体客户 | ✅ **高** |
+| 7 | Accelerating financial reporting with Infor SunSystems Cloud at Thai Fine Sinter | 官方页无日期；第三方 [alion.io](https://alion.io/company/infor/news) 标注 **12-03** | [Infor 官方案例页](https://www.infor.com/customer-stories/thai-fine-sinter-accelerates-financial-reporting) | **Thai Fine Sinter**（泰国精密汽车部件，两工厂） | 客户案例 | 与 Triforce Global Solutions 合作 4 个月完成 SunSystems Cloud 迁移，月结压缩至 1 天、6 人财务团队支撑 3 倍业务增长 | ✅ 内容高 / ⚠️ 日期仅第三方标注，官方页未标日期 |
+
+> **窗口内的其他可核实条目**：GLND System Group 使用 Velocity Suite 整合流程挖掘、自动化与 AI 智能体（[SeedOps 活动聚合](https://www.seedops.co/activities/infor/velocity-suite-is-used-by-gl-nd-system-group-to-bring-together-process-mining-automation-and-ai-agents-to-create-a-more-standardized-way-of-working-across-its-operations-8779352)，聚合页无明确发布日期，仅作生态动态旁证）。
+
+### 必须排除的干扰项（2026-12 检索）
+
+| 干扰项 | 为什么排除 |
+|---|---|
+| **广东亿富智能装备（INFOR）** 12 月 3 条：砂磨系统中标（12-01）、30 万吨 LFP 优秀供应商、容百科技襄阳 20 万吨钠电正极开工（12-05） | 研磨 / 砂磨设备企业，**与软件厂商 Infor 完全无关**；中文检索排名极高，是本站老牌同名干扰项 |
+| **「中创应用服务器软件 InforSuite AS」**（山东省公安厅 12-03、山东省质检院 12-04 中标） | 国产中间件产品名含 "Infor" 字样，与 Infor 无关（2026-12 新发现干扰项） |
+| **华天软件 InforCenter PLM**、智邦国际 / erp1949 站群「Infor 厂商百科」软文 | 前者为国产 PLM 产品名，后者为无客户名的 SEO 软文，均不可收录 |
+| Cobb EMC / First Supply / Weinbrenner / State of Idaho / Midwest Wheel / Aichi Electric 等官方案例页 | 页面**无发布日期**，无法认定为近 30 天新增 |
+| 12-04 CloudSuite Industrial 版本发布、Gartner MQ 连任、12-23 theCUBE Velocity Week 中文解读 | 产品发布 / 分析师认可 / 战略解读，非客户签约或项目上线（Gartner MQ 本站 11-12 已收录） |
+
+---
+
 ## 🏢 新客户落地与成效（2026）
 
 > 以下案例均来自 Infor 官方客户故事 / 案例库（2026 年新增或更新），体现 Velocity Suite、WMS、CloudSuite 在各行业的实际回报。
@@ -306,7 +357,7 @@ Infor 于芝加哥官宣与 Anthropic 达成合作，推出 **Infor Industry AI 
 | **Blue Logística** | 物流 / 巴西 | Infor WMS（3 个站点） | 生产力提升 **+40%**、营收提升 **+35%** |
 | **Smiths News** | 报刊批发分销 / 英国 | Infor WMS（替代纸质拣选） | 仓库生产力提升 **+10%**，服务 22,000+ 零售商 |
 
-> 另在 Velocity Suite 客户故事中亦有：Team Air Distributing（信贷处理提速 90%）、Eagle Foods（需求预测准确率 +20–25%）、Coram（WMS + Velocity Suite 拣选提速 +15%）、White Castle（多事业部上云）、EVMWD（水务公共事业用流程挖掘 + AI 智能体）、Zahid Group（发票到现金效率）等。
+> 另在 Velocity Suite 客户故事中亦有：Team Air Distributing（信贷处理提速 90%）、Eagle Foods（需求预测准确率 +20–25%）、Oglaend System（12 周上线、约 85% 订单直通、年省 1000+ 小时）、Coram（WMS + Velocity Suite 拣选提速 +15%）、White Castle（多事业部上云）、EVMWD（水务公共事业用流程挖掘 + AI 智能体）、Zahid Group（发票到现金效率）等。2026-12 新增 / 核实的具体案例见上文「2026 年 12 月全球客户案例与生态动态」。
 
 ## 📱 国内公众号如何解读 Infor AI（2026-11）
 
@@ -319,8 +370,8 @@ Infor 于芝加哥官宣与 Anthropic 达成合作，推出 **Infor Industry AI 
 
 **共同的解读路径**：官方公告讲「连接器 + 治理」，国内公众号把它还原成一条业务链——缺料 → 影响范围 → 补货方案 → 获批写回。这与本站专题页的判断一致：价值不在「能对话」，而在「每次动单仍走 ERP 既有权限与审批」。
 
-- **同名干扰项**：中文检索还命中 `INFOR／亿富智能装备`（东莞研磨设备）与 `Informa／英富曼`（展会集团），均与 Infor 软件无关；部分 B2B 站群以「上海 Infor WMS 上线支持」为标题发布无客户名的软文，不收录。
-- **检索局限**：微信公众号正文未被搜索引擎完整索引，以上是本轮可回溯到原文的两篇；未检索到 ≠ 不存在。
+- **同名干扰项**：中文检索还命中 `INFOR／亿富智能装备`（东莞研磨设备）、`Informa／英富曼`（展会集团）、`中创应用服务器软件 InforSuite AS`（国产中间件）与 `华天软件 InforCenter PLM`（国产 PLM），均与 Infor 软件无关；部分 B2B 站群以「上海 Infor WMS 上线支持」为标题发布无客户名的软文，不收录。完整干扰项清单见上文「2026 年 12 月全球客户案例与生态动态」。
+- **检索局限**：微信公众号正文未被搜索引擎完整索引，以上是 11 月下旬以来可回溯到原文的两篇；2026-12 三轮近 30 天检索（域名限定 + 实施商关键词 + 标题措辞）均未发现新的国内客户签约 / 启动 / 上线公众号文章，未检索到 ≠ 不存在。国内侧可核实的新线索来自招采平台（沈阳中外运物流，见第五节）。
 
 ---
 
@@ -358,5 +409,5 @@ Infor 是面向行业的云企业软件公司，由 **Koch** 全资持有；产�
 
 ---
 
-**最后更新**：2026-11-30
+**最后更新**：2026-12-30
 **维护者**：崔文远 Troy Cui
