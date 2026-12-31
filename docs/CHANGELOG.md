@@ -2,6 +2,13 @@
 
 本页面记录 Infor 生态开放资源导航站的重大更新。
 
+## 2026-12-31
+- **产品库全量扩充（21 → 37 页，新增 16 页）**：依据 Infor 官方 All Products / Compass / Velocity Suite / CloudSuite / 各经典产品页逐条核实后落盘
+  - **总览 3 页**：`cloudsuite-map.md`（12 个 CloudSuite 与底层 ERP 映射，逐条标 A/B/C 证据级别与「Prophet 21 属 Epicor」「SunSystems 独立」等易混点）、`velocity-suite.md`（六大官方组件、flat-fee、客户成效）、`infor-compass.md`（3,000+ 员工 / 26,000+ 客户 / 150+ 产品；官网 17 项代表清单与 150+ 全集口径区分）
+  - **经典产品 5 页**：`xa.md` / `lx.md` / `system21.md` / `fourth-shift.md` / `visual.md`，收购链、当前版本（LX 8.4/8.4.2、System21 3.2、Fourth Shift 8.00C）、IDF 框架与第三方数字分别标注来源；对 MAPICS 1977/1978、四班 1982/1984 与 1987/1989 入华等冲突口径并列两说，不武断取舍
+  - **长尾/行业/平台 8 页**：`distribution-sx-e.md` / `compass-long-tail.md` / `data-platform.md` / `hospitality.md` / `healthcare-integration.md` / `mongoose.md` / `rhythm-commerce.md` / `nexus-extensions.md`
+  - **同步与修正**：`mkdocs.yml` 导航改 4 组、`index.md` 首页产品表 10 → 37 全量分组；修正 `csi.md` 与 `products/by-product-line/index.md` 中 SyteLine/MAPICS 谱系简写；修 `eam.md` 的 `javascript:void(0)` 占位坏链并补 Sparrows Group 2026-12-03 迁云节点；`nexus.md` 加扩展页交叉引用；双站 `--strict` 构建验证
+
 ## 2026-12-30
 - **行业动态页（`resources/news.md`）补入 12 月近 30 天全部可核实 Infor 内容**
   - **「存量客户持续投入」节扩为三家**：新增「沈阳中外运物流有限公司（Infor WMS）」子节，收录 2026-12「2027年INFOR系统新功能升级采购项目」（12-14 询比 / 12-17 候选 / 12-20 结果，中选雁展科技〔深圳〕有限公司，3 年期按人天计价）与「2027年信息部infor运维服务采购项目」（12-21 / 12-24 / 12-25，3 年期）两单；由 2024-05-24 同主体公告坐实系统为「中外运供应链 WMS 系统服务平台」，明确为存量 Infor WMS 升级/运维而非新签 ERP；与三花、格力并列，并更新「为什么公开信息这么少」第 4 点

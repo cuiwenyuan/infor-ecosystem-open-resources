@@ -107,6 +107,12 @@ description: "Infor EAM 企业资产管理资源导航，收录 EAM 相关的顾
 
 ---
 
+## 2026 年存量客户节点
+
+- **Sparrows Group（2026-12-03）**：将 2015 年起使用的本地 HxGN EAM（原 Infor EAM）迁至多租户云 + Infor OS，支持 **400+ 用户**；由 Progressive TSL 联合发布（[联合新闻稿](https://progressive-tsl.com/press-release-sparrows-group-engages-progressive/)；详见 [行业动态](../resources/news.md)）。
+
+---
+
 ## 产品演变说明
 
 ```
@@ -123,8 +129,8 @@ Infor EAM → (2023年出售) → Hexagon → HxGN EAM
 
 - [Infor LN](ln.md) - 生产维护集成
 - [Infor HCM](hcm.md) - 维护人员管理
-- [Infor SCM](javascript:void\(0\)) - 备件供应链管理
+- [Infor Nexus 扩展能力](nexus-extensions.md) - 备件供应链协同与采购到付款
 
 ---
 
-*最后更新：2026-05-08*
+**最后更新**：2026-12-31

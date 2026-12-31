@@ -14,7 +14,7 @@ description: "CloudSuite Industrial（原 SyteLine）资源导航，收录 CSI �
 | 项目 | 说明 |
 |------|------|
 | **产品类型** | ERP 系统 |
-| **前身** | SyteLine / Infor CloudSuite Industrial |
+| **前身** | **Infor SyteLine**（官方：「CloudSuite Industrial 由 SyteLine 提供支持」，2005 年随 MAPICS 收购进入 Infor；更早谱系 Symix → Frontstep → MAPICS 见 [CloudSuite 映射](cloudsuite-map.md) 与 [XA](xa.md)） |
 | **目标客户** | 中端市场（200-2,000 名员工） |
 | **核心行业** | 电子产品、工业设备、汽车组件、金属加工 |
 | **部署方式** | 云部署（Infor OS/AWS） |
@@ -123,7 +123,8 @@ description: "CloudSuite Industrial（原 SyteLine）资源导航，收录 CSI �
 - [Infor M3](m3.md) — 流程制造版本
 - [Infor MES](mes.md) — 制造运营管理（MOM）平台，作为 CSI 的执行层集成对象（工单释放为 MES 可调度实体、执行数据实时回写）
 - [Infor OS](infor-os.md) — 运行平台
+- [CloudSuite 行业版与底层 ERP 映射](cloudsuite-map.md) — CSI 与 LN / M3 / SX.e / Lawson 的定位对照
 
 ---
 
-**最后更新**：2026-11-04
+**最后更新**：2026-12-31

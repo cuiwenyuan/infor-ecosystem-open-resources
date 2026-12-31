@@ -108,7 +108,8 @@ description: "Infor Nexus（供应链网络平台）资源导航，收录 Nexus 
 - [Infor WMS](wms.md) — 仓库管理与运输计划联动
 - [Infor OS](infor-os.md) — Nexus 运行平台
 - [Infor Birst](../resources/tools.md) — 供应链分析
+- [Infor Nexus 扩展能力](nexus-extensions.md) — Control Center / TMS / P2P / 供应链金融 / ESG / 追溯逐项拆解
 
 ---
 
-**最后更新**：2026-05-09
+**最后更新**：2026-12-31

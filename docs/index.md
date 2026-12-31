@@ -43,18 +43,14 @@ description: "Infor 生态开放资源导航站首页，提供论坛、顾问公
 
 ### 按 Infor 产品浏览
 
-| 产品 | 描述 | 链接 |
-|------|------|------|
-| **Infor LN** | 企业级离散制造 ERP | [浏览](by-product/ln.md) |
-| **Infor M3** | 流程制造 ERP | [浏览](by-product/m3.md) |
-| **CloudSuite Industrial** | 中小企业离散制造 ERP（原 SyteLine） | [浏览](by-product/csi.md) |
-| **Infor WMS** | 云端仓储管理系统（Gartner 领导者） | [浏览](by-product/wms.md) |
-| **Infor Factory Track** | 制造执行系统（MES） | [浏览](by-product/factory-track.md) |
-| **Infor MES** | 制造运营管理（MOM）平台 | [浏览](by-product/mes.md) |
-| **Infor HCM** | 云端人力资本管理（AI 驱动） | [浏览](by-product/hcm.md) |
-| **Infor EAM** | 企业资产管理（现为 HxGN EAM） | [浏览](by-product/eam.md) |
-| **Infor CRM** | 客户关系管理（与 ERP 集成） | [浏览](by-product/crm.md) |
-| **Infor OS** | Infor 操作系统平台 | [浏览](by-product/infor-os.md) |
+> 共 **37 个产品/专题页**（21 个原有 + 16 个 2026-12-31 新增），按「谱系总览 / 核心业务应用 / Compass 经典产品 / 平台与扩展」分组；完整导航见左侧「按产品浏览」。
+
+| 分组 | 产品与链接 |
+|------|-----------|
+| **谱系与总览** | [CloudSuite 行业版映射](by-product/cloudsuite-map.md)（12 行业版 ↔ LN/M3/SyteLine/SX.e/Lawson）、[Velocity Suite](by-product/velocity-suite.md)（AI 加速器）、[Infor Compass](by-product/infor-compass.md)（3,000+ 员工 / 26,000+ 客户 / 150+ 经典产品）、[Infor OS](by-product/infor-os.md)、[Infor ION](by-product/ion.md) |
+| **核心 ERP 与业务应用** | [LN](by-product/ln.md)、[M3](by-product/m3.md)、[CloudSuite Industrial](by-product/csi.md)、[SunSystems](by-product/sunsystems.md)、[WMS](by-product/wms.md)、[Factory Track](by-product/factory-track.md)、[MES](by-product/mes.md)、[HCM](by-product/hcm.md)、[EAM](by-product/eam.md)、[CRM](by-product/crm.md)、[FSM](by-product/fsm.md)、[Nexus](by-product/nexus.md)、[CPQ](by-product/cpq.md)、[Birst](by-product/birst.md)、[PLM](by-product/plm.md)、[Supply Planning](by-product/supply-planning.md)、[YMS](by-product/yms.md)、[d/EPM](by-product/d-epm.md)、[QMS](by-product/qms.md) |
+| **经典产品（Compass 维护）** | [XA（原 MAPICS）](by-product/xa.md)、[LX（原 BPCS）](by-product/lx.md)、[System21（原 JBA）](by-product/system21.md)、[Fourth Shift（四班）](by-product/fourth-shift.md)、[VISUAL](by-product/visual.md)、[Distribution SX.e](by-product/distribution-sx-e.md)、[Compass 长尾产品清单](by-product/compass-long-tail.md) |
+| **平台、数据与扩展** | [数据与自动化平台](by-product/data-platform.md)（Data Fabric / Process Intelligence / RPA / Ming.le）、[Mongoose](by-product/mongoose.md)、[Rhythm for Commerce](by-product/rhythm-commerce.md)、[Nexus 扩展能力](by-product/nexus-extensions.md)、[酒店与餐饮软件线](by-product/hospitality.md)、[Cloverleaf 与医疗互操作](by-product/healthcare-integration.md) |
 
 ### 按产品分类浏览
 
@@ -160,6 +156,13 @@ description: "Infor 生态开放资源导航站首页，提供论坛、顾问公
 ---
 
 ### 📅 项目动态
+
+#### 2026-12-31
+- 🗂️ **产品谱系全量扩充：新增 16 个产品/专题页**（`by-product/`，21 → 37 页；双站导航与首页产品表已同步分组）
+  - **3 个总览页**：[CloudSuite 行业版映射](by-product/cloudsuite-map.md)（12 个官方 CloudSuite ↔ LN / M3 / SyteLine / SX.e / Lawson，逐条附官方依据与 A/B/C 证据级别）、[Velocity Suite](by-product/velocity-suite.md)（官方六大组件 / 统一年费 / 客户成效）、[Infor Compass](by-product/infor-compass.md)（3,000+ 员工 / 26,000+ 客户 / 150+ 产品，官网展示 17 项代表清单）
+  - **5 个经典产品页**：[XA（原 MAPICS）](by-product/xa.md)、[LX（原 BPCS，8.4 / 8.4.2）](by-product/lx.md)、[System21（原 JBA，3.2 + HTML5）](by-product/system21.md)、[Fourth Shift（四班，8.00C）](by-product/fourth-shift.md)、[VISUAL](by-product/visual.md)——收购链与版本逐条核对，MAPICS 1977/1978 与四班 1982/1984、1987/1989 入华等口径分歧并列标注
+  - **8 个长尾/行业/平台页**：[Distribution SX.e](by-product/distribution-sx-e.md)、[Compass 长尾产品清单](by-product/compass-long-tail.md)（CBS / F9 / Pegasus / EnRoute / AMSI 等）、[数据与自动化平台](by-product/data-platform.md)（Data Fabric / Process Intelligence / RPA / Ming.le）、[酒店与餐饮线](by-product/hospitality.md)（HMS / RMS / Portico 等）、[Cloverleaf 与医疗互操作](by-product/healthcare-integration.md)、[Mongoose](by-product/mongoose.md)、[Rhythm for Commerce](by-product/rhythm-commerce.md)、[Nexus 扩展能力](by-product/nexus-extensions.md)
+  - **严谨性治理**：全部数字标注官方/第三方出处；未核实的年份、版本号、收购链明确标注「待核」或并列两说；顺手修正 `csi.md`／`by-product-line` 中 SyteLine 与 MAPICS 的谱系简写、`eam.md` 的占位坏链并补 Sparrows Group 2026-12-03 迁云节点
 
 #### 2026-12-30
 - 🌏 **行业动态页补入 12 月近 30 天全部可核实 Infor 内容**（`resources/news.md`）

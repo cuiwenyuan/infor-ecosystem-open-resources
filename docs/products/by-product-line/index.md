@@ -58,7 +58,7 @@ Infor 通过收购多家知名 ERP 厂商形成了多元化的产品线，每款
 
 | 项目 | 详情 |
 |------|------|
-| **前身** | SyteLine / MAPICS |
+| **前身** | **SyteLine**（更早谱系：Symix → Frontstep → 2003 被 MAPICS 收购 → 2005 随 MAPICS 进入 Infor；注意 MAPICS 自有 IBM i 产品线演变为 [Infor XA](../../by-product/xa.md)，与 SyteLine 是两条不同产品线） |
 | **目标客户** | 中端市场（SMB）制造业 |
 | **核心行业** | 中小型离散制造、工业设备、机械加工、汽车零部件 |
 | **部署方式** | 云部署、本地部署 |
@@ -360,6 +360,19 @@ Infor Birst 是基于 SaaS 的现代 BI 平台，以"网络化分析（Networked
 
 ---
 
+## 🏛️ 谱系总览与 Compass 经典产品
+
+> Infor 通过数十年收购形成极宽产品线。以下总览页与经典产品页供存量客户与选型对照：
+
+- [CloudSuite 行业版与底层 ERP 映射](../../by-product/cloudsuite-map.md) — 12 个 CloudSuite ↔ LN / M3 / SyteLine / SX.e / Lawson（逐条附官方依据与证据级别）
+- [Infor Velocity Suite](../../by-product/velocity-suite.md) — 与每个 CloudSuite 配对的 AI 加速器
+- [Infor Compass](../../by-product/infor-compass.md) — 3,000+ 员工 / 26,000+ 客户 / 150+ 经典产品支持单元
+- [Infor XA（原 MAPICS）](../../by-product/xa.md) ｜ [Infor LX（原 BPCS）](../../by-product/lx.md) ｜ [Infor System21（原 JBA）](../../by-product/system21.md)
+- [Infor Fourth Shift（四班）](../../by-product/fourth-shift.md) ｜ [Infor VISUAL](../../by-product/visual.md) ｜ [Distribution SX.e](../../by-product/distribution-sx-e.md)
+- [Compass 长尾产品清单](../../by-product/compass-long-tail.md) ｜ [数据与自动化平台](../../by-product/data-platform.md) ｜ [酒店餐饮线](../../by-product/hospitality.md) ｜ [Cloverleaf 医疗互操作](../../by-product/healthcare-integration.md) ｜ [Mongoose](../../by-product/mongoose.md) ｜ [Rhythm for Commerce](../../by-product/rhythm-commerce.md) ｜ [Nexus 扩展能力](../../by-product/nexus-extensions.md)
+
+---
+
 ## 📎 其他分类视角
 
 - **[按业务功能浏览 →](../by-function/index.md)** — 根据业务需求查找对应产品
@@ -368,4 +381,4 @@ Infor Birst 是基于 SaaS 的现代 BI 平台，以"网络化分析（Networked
 
 ---
 
-**最后更新**：2026-05-08
+**最后更新**：2026-12-31
