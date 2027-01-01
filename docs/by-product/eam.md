@@ -14,7 +14,7 @@ description: "Infor EAM 企业资产管理资源导航，收录 EAM 相关的顾
 | 项目 | 说明 |
 |------|------|
 | **产品类型** | 企业资产管理（EAM） |
-| **现状** | 已出售给 Hexagon，现为 **HxGN EAM**（2023年起） |
+| **现状** | 已出售给 Hexagon，现为 **HxGN EAM**（2021-07-06 宣布、2021 Q4 完成交易） |
 | **原目标客户** | 资产密集型中大型企业 |
 | **核心行业** | 制造、生命科学、市政、车队/运输、设施管理 |
 | **部署方式** | 原支持云/本地，现为 Hexagon 云 SaaS |
@@ -81,7 +81,7 @@ description: "Infor EAM 企业资产管理资源导航，收录 EAM 相关的顾
 ### 工具与插件
 | 名称 | 类型 | 链接 |
 |------|------|------|
-| HxGN EAM（原 Infor EAM） | 产品官网 | [访问](https://www.infor.com/products/) |
+| HxGN EAM（原 Infor EAM） | Hexagon 产品官网（该站对自动检测返回 403，人工可访问） | [访问](https://hexagon.com/solutions/enterprise-asset-management) |
 | Infor ION | EAM 与 ERP 集成 | [文档](https://docs.infor.com) |
 
 ---
@@ -116,7 +116,7 @@ description: "Infor EAM 企业资产管理资源导航，收录 EAM 相关的顾
 ## 产品演变说明
 
 ```
-Infor EAM → (2023年出售) → Hexagon → HxGN EAM
+Infor EAM → (2021-07-06 宣布出售 / 2021 Q4 完成) → Hexagon → HxGN EAM
 ```
 
 - Infor EAM 原有客户可继续获得 Hexagon 支持

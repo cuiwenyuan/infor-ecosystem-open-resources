@@ -40,8 +40,10 @@ description: "Infor LN 资源导航，收录 LN 相关的顾问公司、技术�
 | ~1990s | Baan IV (4.0) | 经典版本，国内仍有大量用户 |
 | ~1990s末 | Baan V (5.0 / 5.1 / 5.2) | 后续演进版本 |
 | 1995 | Baan IPO 上市 | 年销售增长 91%，威胁 SAP 市场地位 |
-| 1998前后 | 被 Invensys 收购 | 英国工业自动化集团 Invensys 收购 Baan |
-| 2003 | SSA ERP LN 6.1 | Invensys 以 $135M 出售 Baan 事业部给 SSA Global，产品更名 |
+| 1998 | Baan 财务丑闻爆发 | 收入确认问题曝光、股价暴跌（此前 1995 IPO 后高速增长） |
+| 2000-06 | 被 Invensys 收购 | 英国工业自动化集团 Invensys 以约 **$700M** 收购 Baan |
+| 2003-06 | 转售 SSA Global | Invensys 以 **$135M** 出售 Baan 事业部给 SSA Global，产品更名 **SSA ERP Ln** |
+| 2005-08 | SSA ERP LN 6.1 | SSA Global 发布 6.1 版本 |
 | 2006 | Infor ERP LN 6.1 | Infor 收购 SSA Global，纳入 Infor 产品线 |
 | ~2008-2010 | LN 6.1 FP6 / FP7 | Feature Pack 增量更新 |
 | ~2013 | **Infor LN 10.3** | 版本号从 6.1 跳跃至 10.3（待核实具体年份） |
@@ -182,6 +184,7 @@ Infor LN 的前身是荷兰 Baan 公司（1978年创立）开发的 Baan ERP，�
 - [CloudSuite Industrial](csi.md) — 中端离散制造版本
 - [Infor MES](mes.md) — 制造运营管理（MOM）平台，作为 LN 的执行层集成对象（工单释放为 MES 可调度实体、执行数据实时回写）
 - [Infor OS](infor-os.md) — 运行平台
+- [产品谱系与收购年表](../resources/infor-lineage-acquisitions.md) — Baan → Invensys → SSA Global → Infor 的逐条出处
 
 ---
 

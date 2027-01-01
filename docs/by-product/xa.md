@@ -27,7 +27,7 @@ description: "Infor XA 经典离散制造 ERP 资源导航：IBM MAPICS 血统�
 
 | 时间 | 事件 | 依据 |
 |------|------|------|
-| **1977 / 1978** | IBM 推出 MAPICS（MRP 软件包）。⚠️ **口径分歧**：[Wikipedia/Infor XA](http://en.wikipedia.com/wiki/Infor_XA) 与 [Wikiwand](https://www.wikiwand.com/en/MAPICS) 记 **1977**；[PCMag](https://www.pcmag.com/encyclopedia/term/mapics) 与 [MBA 智库百科](https://wiki.mbalib.com/wiki/Infor%E5%85%AC%E5%8F%B8) 记 **1978**。本站不武断取舍，并列两说 | 第三方 |
+| **1977 / 1978** | IBM 推出 MAPICS（MRP 软件包）。⚠️ **口径分歧**：[Wikipedia/Infor XA](https://en.wikipedia.org/wiki/Infor_XA) 记 **1977**；[PCMag](https://www.pcmag.com/encyclopedia/term/mapics) 与 [MBA 智库百科](https://wiki.mbalib.com/wiki/Infor%E5%85%AC%E5%8F%B8) 记 **1978**。本站不武断取舍，并列两说 | 第三方 |
 | **1993** | IBM 将 MAPICS 出售给 Marcam Corporation | Wikipedia / PCMag |
 | **1997** | Marcam 分拆，MAPICS Incorporated 成立（曾于 NASDAQ 上市：MAPX） | Wikipedia / MBA 智库 |
 | **2003-02** | MAPICS Inc. 完成收购 Frontstep（其产品即 **SyteLine**，后成为 CloudSuite Industrial 底座） | [MBA 智库](https://wiki.mbalib.com/wiki/Infor%E5%85%AC%E5%8F%B8) / Wikipedia |
@@ -47,11 +47,11 @@ description: "Infor XA 经典离散制造 ERP 资源导航：IBM MAPICS 血统�
   - **0 / near zero**：升级时处理修改与扩展所需时间接近零
   - **5X–10X**：系统修改与扩展开发速度较传统方式快 5–10 倍
 
-> ⚠️ **版本号口径**：官方 XA 产品页未标注当前稳定版本号；第三方资料记 **Release 10**（Wikipedia），Infor 官方 [IDF 文章](https://www.infor.com/en-nl/news/why-infors-idf-is-important-for-customer-innovation) 提及「XA 10-plus release」。具体版本请以 Infor 客户中心/合同为准。
+> ⚠️ **版本号口径**：官方 XA 产品页未标注当前稳定版本号；第三方资料记 **Release 10**（Wikipedia），IT Jungle 采访报道 [《Why Infor's IDF Is Important for Customer Innovation》](https://www.itjungle.com/2022/05/25/why-infors-idf-is-important-for-customer-innovation/) 提及「XA 10-plus release」。具体版本请以 Infor 客户中心/合同为准。
 
 ## 技术栈与 IDF
 
-Infor 官方 [《Why Infor's IDF Is Important for Customer Innovation》](https://www.infor.com/en-nl/news/why-infors-idf-is-important-for-customer-innovation) 明确 **IDF 是 XA(MAPICS)、LX(BPCS)、System21 三条 IBM i 产品线的共同战略扩展框架**：
+IT Jungle 2022 采访报道 [《Why Infor's IDF Is Important for Customer Innovation》](https://www.itjungle.com/2022/05/25/why-infors-idf-is-important-for-customer-innovation/)（采访 Infor 产品开发副总裁 Robert Russell）明确 **IDF 是 XA(MAPICS)、LX(BPCS)、System21 三条 IBM i 产品线的共同战略扩展框架**：
 
 - 元数据驱动、多用户界面、单一代码库；Java 基础（最初由 MAPICS 开发）
 - 子组件：PowerLink（Windows 客户端）、Link Manager（管理端）、**Net-Link**（浏览器客户端，逐步取代 PowerLink）、System-Link（XML 事务接口）、Enterprise Integrator（服务端扩展对象）

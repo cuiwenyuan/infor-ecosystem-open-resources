@@ -60,7 +60,7 @@ description: "Infor LX 经典流程与离散混合制造 ERP 资源导航：BPCS
 | **Infor LX** | SSA BPCS | **流程 + 离散混合**，配方/批次/保质期/副产品能力强 |
 | [Infor System21](system21.md) | JBA / Geac | 制造 + 分销 + 服务，食品饮料/FMCG/设备服务见长 |
 
-三者同属 Infor Compass 的 IBM i 产品线，且**共同以 IDF 为现代化扩展框架**（[Infor 官方 IDF 文章](https://www.infor.com/en-nl/news/why-infors-idf-is-important-for-customer-innovation)）。
+三者同属 Infor Compass 的 IBM i 产品线，且**共同以 IDF 为现代化扩展框架**（[IT Jungle 2022 采访报道](https://www.itjungle.com/2022/05/25/why-infors-idf-is-important-for-customer-innovation/)，采访 Infor 产品开发副总裁 Robert Russell）。
 
 ---
 

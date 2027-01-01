@@ -14,7 +14,7 @@ description: "Infor VISUAL 订单驱动制造 ERP 资源导航：Engineering Mas
 | 项目 | 说明 |
 |------|------|
 | **产品类型** | 订单驱动制造 ERP（MTO / ETO / 混合模式） |
-| **血统** | 官方称「remained true to its **VISUAL Manufacturing** roots」；⚠️ 官方产品页未给出 DCD 收购年份与当前版本号，本站不臆补 |
+| **血统** | 源自 **Lilly Software Associates** 的 **VISUAL Manufacturing**（1991 年推出，创始人 Dick Lilly）；**2004-10** 随 Lilly Software 并入 Infor（[加拿大商标转让记录](https://ised-isde.canada.ca/cipo/trademark-search/1055918?lang=eng&langUrl=%3Flang%3Dfre) 记 2004-10-19 权利由 Lilly Software Associates 转至 Infor；[LillyWorks 创始人回溯](https://www.lillyworks.com/blog/from-ibm-to-lillyworks-an-evolution) 记 2004 年出售）。⚠️ 官方产品页未给当前版本号，本站不臆补；详见 [产品谱系与收购年表](../resources/infor-lineage-acquisitions.md) |
 | **核心行业** | 工业制造、航空航天与国防、机械设备、医疗器械、高科技、汽车与特种车辆 |
 | **support 单元** | [Infor Compass](infor-compass.md)（官网 Compass Products → Manufacturing；亦在 [All Products](https://www.infor.com/en/products) V 组） |
 | **部署** | 官方称提供多种部署选项（deployment options），多实体、多站点、多币种 |

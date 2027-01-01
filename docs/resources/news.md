@@ -151,7 +151,7 @@ Infor 于芝加哥官宣与 Anthropic 达成合作，推出 **Infor Industry AI 
 | 可用性 | 仅向**部分 Velocity Suite 客户**开放；客户需自备 Claude 许可（Team / Enterprise 计划须 Owner 先启用连接器），管理员激活连接器；官方称将逐步增加角色、技能与应用 |
 | 定位 | Velocity Suite 仍是基础（治理、本体、行业用例）；Claude 连接器是补充入口，**不取代** GenAI Assistant 与角色工作台 |
 
-- 来源：[Infor 官方新闻稿（2026-11-12）](https://www.infor.com/en-au/news/infor-and-anthropic-announce-partnership)｜[Infor 官方博客 — From insight to action](https://www.infor.com/en-au/blog/claude-in-manufacturing-operations)｜[Claude 连接器产品页](https://www.infor.com/platform/enterprise-ai/claude-connector)｜[ERPimplementation.eu 周报（11-17~21）](https://www.erpimplementation.eu/en/erp-weekly-watch-17-21-november-2026-acquisition-sovereign-cloud-ai-agents)
+- 来源：[Infor 官方新闻稿（2026-11-12）](https://www.infor.com/en-au/news/infor-and-anthropic-announce-partnership)｜[Infor 官方博客 — From insight to action](https://www.infor.com/en-gb/blog/infor-anthropic-for-manufacturing-operations)｜[Claude 连接器产品页](https://www.infor.com/platform/enterprise-ai/claude-connector)｜[ERPimplementation.eu 周报（11-17~21）](https://www.erpimplementation.eu/en/erp-weekly-watch-17-21-november-2026-acquisition-sovereign-cloud-ai-agents)
 - **口径提示**：官方公告面向「制造业运营」，**未点名 LN**；第三方解读（zodioo）指出公开配置指南以 **M3** 为例。对 LN 用户而言，2026.10 公告的 MCP 架构口径（读走 OData REST / 写走 ION BOD）仍适用，但连接器在 LN 租户的实际可用性请逐租户确认；另 Claude 许可费用由客户自付，不在 ERP 许可内。完整拆解见 [Infor LN AI 智能体架构专题页](ln-ai-agents-mcp.md#claude-connector)。
 
 ---
@@ -329,7 +329,7 @@ Infor 于芝加哥官宣与 Anthropic 达成合作，推出 **Infor Industry AI 
 | 6 | Nagarro and Infor partner to drive industry-curated ERP transformation across North America | **2026-12-17** | [Nagarro 官方新闻稿](https://www.nagarro.com/en/news-press-release/nagarro-and-infor-partner-to-drive-industry-curated-erp-transformation-across-north-america) | Infor × Nagarro | 生态合作（**非客户签约**） | 扩大北美战略合作，授权 source / co-sell / deliver，覆盖 M3 / WMS / EPM / Factory Track / Mongoose / Optiva；未点名具体客户 | ✅ **高** |
 | 7 | Accelerating financial reporting with Infor SunSystems Cloud at Thai Fine Sinter | 官方页无日期；第三方 [alion.io](https://alion.io/company/infor/news) 标注 **12-03** | [Infor 官方案例页](https://www.infor.com/customer-stories/thai-fine-sinter-accelerates-financial-reporting) | **Thai Fine Sinter**（泰国精密汽车部件，两工厂） | 客户案例 | 与 Triforce Global Solutions 合作 4 个月完成 SunSystems Cloud 迁移，月结压缩至 1 天、6 人财务团队支撑 3 倍业务增长 | ✅ 内容高 / ⚠️ 日期仅第三方标注，官方页未标日期 |
 
-> **窗口内的其他可核实条目**：GLND System Group 使用 Velocity Suite 整合流程挖掘、自动化与 AI 智能体（[SeedOps 活动聚合](https://www.seedops.co/activities/infor/velocity-suite-is-used-by-gl-nd-system-group-to-bring-together-process-mining-automation-and-ai-agents-to-create-a-more-standardized-way-of-working-across-its-operations-8779352)，聚合页无明确发布日期，仅作生态动态旁证）。
+> **窗口内的其他条目（原始链接已失效，不计为可核实依据）**：GLND System Group 使用 Velocity Suite 整合流程挖掘、自动化与 AI 智能体（原 [SeedOps 活动聚合](https://www.seedops.co/activities/infor/velocity-suite-is-used-by-gl-nd-system-group-to-bring-together-process-mining-automation-and-ai-agents-to-create-a-more-standardized-way-of-working-across-its-operations-8779352) 于 2026-12-31 全站外链巡检返回 404，SeedOps 提示「This page drifted out of orbit」；链接仅留档备查，不作为可核实信源）。
 
 ### 必须排除的干扰项（2026-12 检索）
 

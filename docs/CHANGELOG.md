@@ -3,6 +3,10 @@
 本页面记录 Infor 生态开放资源导航站的重大更新。
 
 ## 2026-12-31
+- **新增独立专题页《Infor 产品谱系与收购年表》（`resources/infor-lineage-acquisitions.md`）**：A/B/C 三级证据整理 2002–2026 收购与剥离年表、mermaid 产品谱系主干图、18 条产品逐条溯源表、10 条易混点纠错与分级来源清单；同步导航与首页入口
+- **外链可达性逐页复核（`link_audit_2026-12-31.md`）**：16 个新增页 + 5 个同步页共 172 处外链引用 / 109 条去重 URL，GET + 浏览器 UA + 内容校验，**0 条 404/410、0 条软 404**；7 条 403 与 5 条网络失败逐条确认为反爬或代理波动
+  - 同步事实纠错：`xa.md` wikipedia.com 域名笔误；`xa.md`/`lx.md`/`system21.md` 把 IT Jungle 采访报道误标「Infor 官方」；`eam.md` EAM 出售年份 2023 → 2021-07 宣布 / Q4 完成并修 HxGN EAM 官网；`visual.md`/`infor-compass.md` VISUAL 血统改 Lilly Software（非 DCD）、删除未证实的 Datix 与 Daly.Commerce 直接前身简写；`ln.md` Baan 被 Invensys 收购改 2000-06（1998 为财务丑闻）
+- **全站外链基线巡检（`link_audit_all_2026-12-31.md`）**：196 个文件 / 1,412 处外链引用 / 730 条去重 URL；27 条 404 中 8 条为 URL 模板占位、19 条为真实失效。本轮修复 2 条与本轮内容相关的真 404（Infor Claude 官方博客迁至 `/en-gb/blog/infor-anthropic-for-manufacturing-operations`，`ln-ai-agents-mcp.md`/`news.md`/`release-notes.md` 同步；SeedOps GLND 活动页下线，`news.md` 标注失效不计为可核实依据）；其余 17 条历史页 404 留作下一轮治理
 - **产品库全量扩充（21 → 37 页，新增 16 页）**：依据 Infor 官方 All Products / Compass / Velocity Suite / CloudSuite / 各经典产品页逐条核实后落盘
   - **总览 3 页**：`cloudsuite-map.md`（12 个 CloudSuite 与底层 ERP 映射，逐条标 A/B/C 证据级别与「Prophet 21 属 Epicor」「SunSystems 独立」等易混点）、`velocity-suite.md`（六大官方组件、flat-fee、客户成效）、`infor-compass.md`（3,000+ 员工 / 26,000+ 客户 / 150+ 产品；官网 17 项代表清单与 150+ 全集口径区分）
   - **经典产品 5 页**：`xa.md` / `lx.md` / `system21.md` / `fourth-shift.md` / `visual.md`，收购链、当前版本（LX 8.4/8.4.2、System21 3.2、Fourth Shift 8.00C）、IDF 框架与第三方数字分别标注来源；对 MAPICS 1977/1978、四班 1982/1984 与 1987/1989 入华等冲突口径并列两说，不武断取舍

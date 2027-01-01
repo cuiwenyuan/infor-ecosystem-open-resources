@@ -21,7 +21,7 @@ description: "Infor Compass 经典产品支持业务单元介绍：3,000+ 员工
 
 ## Compass 的定位与价值
 
-Infor 通过数十年收购形成极宽的产品谱系（Baan、MAPICS、SSA Global/BPCS、JBA/Geac、SoftBrands/Fourth Shift、DCD/VISUAL、Lawson、Datix、Pegasus 等）。Compass 的职责是把这些**仍在大量企业运行**的产品纳入长期维护与创新轨道，而不是让客户被迫迁移：
+Infor 通过数十年收购形成极宽的产品谱系（Baan、MAPICS、SSA Global/BPCS、JBA/Geac、SoftBrands/Fourth Shift、Lilly Software/VISUAL、NxTrend/SX.e、Lawson、Pegasus 等；逐条出处见 [产品谱系与收购年表](../resources/infor-lineage-acquisitions.md)）。Compass 的职责是把这些**仍在大量企业运行**的产品纳入长期维护与创新轨道，而不是让客户被迫迁移：
 
 - **深度产品与市场专长**：聚集产品专家，按产品自身价值规划未来
 - **应用经济思维**：以 mutual benefit 的长期合作关系支持客户既有投资
@@ -54,8 +54,8 @@ Infor 通过数十年收购形成极宽的产品谱系（Baan、MAPICS、SSA Glo
 | **Infor LX** | SSA Global BPCS → 2006 Infor 收购 SSA Global | [LX](lx.md) |
 | **Infor System21** | JBA → Geac → 2005/07 转入 Infor | [system21](system21.md) |
 | **Infor Fourth Shift（四班）** | 1982 创立 → SoftBrands → 2009 Infor 收购 | [fourth-shift](fourth-shift.md) |
-| **Infor VISUAL** | DCD / Visual Manufacturing | [visual](visual.md) |
-| **Distribution SX.e** | GAP → Trend → SX Enterprise → Daly.Commerce → Infor | [distribution-sx-e](distribution-sx-e.md) |
+| **Infor VISUAL** | Lilly Software（VISUAL Manufacturing，1991）→ 2004 并入 Infor | [visual](visual.md) |
+| **Distribution SX.e** | GAP / Trend → SX Enterprise（NxTrend，2004 并入 Infor；Daly.Commerce 归属关系未证实） | [distribution-sx-e](distribution-sx-e.md) |
 | **Compass 长尾产品** | CBS / F9 / Pegasus / EnRoute / AMSI / COM / Blending 等 | [compass-long-tail](compass-long-tail.md) |
 
 ---

@@ -102,6 +102,7 @@ Lawson    → Healthcare / Public Sector
 - [Infor LN](ln.md) ｜ [Infor M3](m3.md) ｜ [CloudSuite Industrial](csi.md)
 - [Distribution SX.e](distribution-sx-e.md) ｜ [SunSystems](sunsystems.md)
 - [Infor Velocity Suite](velocity-suite.md) ｜ [Infor Compass](infor-compass.md) ｜ [Infor OS](infor-os.md)
+- [产品谱系与收购年表](../resources/infor-lineage-acquisitions.md)（各底层 ERP 的收购来源与证据级别）
 
 ---
 

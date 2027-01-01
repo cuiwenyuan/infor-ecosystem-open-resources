@@ -50,7 +50,7 @@ description: "Infor System21 经典 ERP 资源导航：JBA→Geac→Infor 收购
 
 ## 与 IDF 的关系
 
-Infor 官方 [《Why Infor's IDF Is Important for Customer Innovation》](https://www.infor.com/en-nl/news/why-infors-idf-is-important-for-customer-innovation) 将 System21 与 XA、LX 并列为 IDF 重点覆盖的三条 IBM i ERP 产品线，用于以元数据驱动、发布透明的方式扩展功能与现代化界面。
+IT Jungle 2022-05-25 采访 Infor 产品开发副总裁 Robert Russell 的 [《Why Infor's IDF Is Important for Customer Innovation》](https://www.itjungle.com/2022/05/25/why-infors-idf-is-important-for-customer-innovation/) 将 System21 与 XA、LX 并列为 IDF 重点覆盖的三条 IBM i ERP 产品线，用于以元数据驱动、发布透明的方式扩展功能与现代化界面（旧 Infor 站点链接现已 301 跳转至此，非 Infor 官方原文）。
 
 ---
 

@@ -114,7 +114,7 @@ Infor 于 11 月 4 日连发三篇官方博客，把 10 月发布中的「可执
 | **治理** | 沿用 Infor 既有角色权限 + 单点登录；逐次变更需明确批准；操作记录在 Infor（审计在系统内） |
 | **战略口径** | Claude = Infor 产品交互首选 AI 助手；Claude 模型 = Industry AI 首选模型 |
 | **可用性** | 部分 Velocity Suite 客户；需自备 Claude 许可；管理员激活连接器。官方公告未点名 LN，公开配置指南以 M3 为例，LN 侧可用性请逐租户确认 |
-| **官方链接** | [新闻稿](https://www.infor.com/en-au/news/infor-and-anthropic-announce-partnership) ｜ [官方博客](https://www.infor.com/en-au/blog/claude-in-manufacturing-operations) ｜ [连接器产品页](https://www.infor.com/platform/enterprise-ai/claude-connector) |
+| **官方链接** | [新闻稿](https://www.infor.com/en-au/news/infor-and-anthropic-announce-partnership) ｜ [官方博客](https://www.infor.com/en-gb/blog/infor-anthropic-for-manufacturing-operations) ｜ [连接器产品页](https://www.infor.com/platform/enterprise-ai/claude-connector) |
 
 ### SunSystems Cloud — 2025 年 10 月更新
 

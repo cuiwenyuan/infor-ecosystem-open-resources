@@ -37,6 +37,7 @@ description: "Infor 生态开放资源导航站首页，提供论坛、顾问公
 | 🎬 **视频与课程** | YouTube、Bilibili、Webinar 回放 | [浏览](resources/videos.md) |
 | 📖 **官方文档导航** | Infor Documentation 按产品分类入口 | [浏览](resources/official-docs.md) |
 | 💻 **开发者资源中心** | 4GL 代码库、API 开发、故障代码百科、LN 开发系列 | [浏览](developer/index.md) |
+| 🧬 **产品谱系与收购年表** | 2002–2026 收购/剥离时间线、产品线血统与 A/B/C 证据分级 | [浏览](resources/infor-lineage-acquisitions.md) |
 | 📖 **Infor 术语表** | 产品/技术/行业术语中英文释义 | [浏览](resources/glossary.md) |
 | 🇨🇳 **中国专区** | 中文资源、顾问、培训、社群 | [浏览](china/index.md) |
 | 📱 **微信公众号/社群** | 中文技术交流、知识星球 | [浏览](resources/wechat-communities.md) |
@@ -158,6 +159,10 @@ description: "Infor 生态开放资源导航站首页，提供论坛、顾问公
 ### 📅 项目动态
 
 #### 2026-12-31
+- 🧬 **新增「Infor 产品谱系与收购年表」独立专题页 + 外链可达性逐页复核**（`resources/infor-lineage-acquisitions.md`）
+  - 按 A（官方/监管）/ B（权威汇编）/ C（第三方待核）三级证据梳理 2002–2026 收购与剥离年表、主要产品线血统图与 10 条易混点纠错；依据 Infor 20 周年稿、SEC 文件、Hexagon 公告、加拿大商标局记录等逐条校对
+  - 逐页复核新增 16 页及同步页共 172 处外链引用（109 条去重 URL）：**0 条 404/410、0 条软 404**；同步修正 `xa.md` 的 wikipedia.com 笔误、IDF 报道误标「Infor 官方」（实为 IT Jungle 采访，3 页）、`eam.md` EAM 出售年份（2023 → 2021）与 HxGN EAM 官网、`visual.md` / `infor-compass.md` VISUAL 血统（Lilly Software 非 DCD）、`ln.md` Baan 被 Invensys 收购年份（1998 → 2000-06）
+  - 详细复核记录见仓库根目录 `link_audit_2026-12-31.md`；另完成全站外链基线巡检（`link_audit_all_2026-12-31.md`，730 条去重 URL），修复 2 条与本轮内容相关的真 404（Infor Claude 官方博客新址、SeedOps 活动页下线标注），其余 17 条历史页 404 留作下一轮治理
 - 🗂️ **产品谱系全量扩充：新增 16 个产品/专题页**（`by-product/`，21 → 37 页；双站导航与首页产品表已同步分组）
   - **3 个总览页**：[CloudSuite 行业版映射](by-product/cloudsuite-map.md)（12 个官方 CloudSuite ↔ LN / M3 / SyteLine / SX.e / Lawson，逐条附官方依据与 A/B/C 证据级别）、[Velocity Suite](by-product/velocity-suite.md)（官方六大组件 / 统一年费 / 客户成效）、[Infor Compass](by-product/infor-compass.md)（3,000+ 员工 / 26,000+ 客户 / 150+ 产品，官网展示 17 项代表清单）
   - **5 个经典产品页**：[XA（原 MAPICS）](by-product/xa.md)、[LX（原 BPCS，8.4 / 8.4.2）](by-product/lx.md)、[System21（原 JBA，3.2 + HTML5）](by-product/system21.md)、[Fourth Shift（四班，8.00C）](by-product/fourth-shift.md)、[VISUAL](by-product/visual.md)——收购链与版本逐条核对，MAPICS 1977/1978 与四班 1982/1984、1987/1989 入华等口径分歧并列标注

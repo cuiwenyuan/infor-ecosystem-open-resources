@@ -372,7 +372,7 @@ sequenceDiagram
 - [WorkAI.tv — How open ERP APIs and data speed up agentic AI integration](https://workai.tv/?p=10060)（Infor vs SAP 开放 / 控制格局）
 - [Pexon — Infor LN integration for AI agents: which interface reads, which one writes](https://pexon.com/connectors/infor)（读 / 写接口分治、MCP server limited availability 现实、6 个前置问题）
 - [Infor 官方新闻稿 — Infor and Anthropic Announce Partnership（2026-11-12）](https://www.infor.com/en-au/news/infor-and-anthropic-announce-partnership)（Claude 连接器、首批 3 角色、治理与可用性）
-- [Infor 官方博客 — From insight to action: Bringing Claude into the operations that run manufacturing](https://www.infor.com/en-au/blog/claude-in-manufacturing-operations)（三角色工作流细节、读写动作清单、Velocity Suite 定位、Agentic Enterprise 愿景）
+- [Infor 官方博客 — From insight to action: Bringing Claude into the operations that run manufacturing](https://www.infor.com/en-gb/blog/infor-anthropic-for-manufacturing-operations)（三角色工作流细节、读写动作清单、Velocity Suite 定位、Agentic Enterprise 愿景）
 - [Infor Claude 连接器产品页](https://www.infor.com/platform/enterprise-ai/claude-connector)（双向读写、角色感知 SSO 与起始视图、联合认证、12-03 网络研讨）
 - [zodioo — 智能體動一張單之前，先算它會牽連誰（2026-11-13）](https://www.zodioo.com/zh_TW/blog/3/erp-agent-impact-infor-anthropic-1113-995)（中文深度解读：牵连分析视角、公开配置指南以 M3 为例）
 - [Infor Community — October 2026 Release（Distribution）](https://community.infor.com/releases/october2026/distribution)（启用步骤权威入口）
