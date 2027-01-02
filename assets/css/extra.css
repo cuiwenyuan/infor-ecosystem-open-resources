@@ -911,3 +911,30 @@
     min-width: 42px;
   }
 }
+
+/* 页脚国内镜像站入口 */
+.md-footer__mirror {
+  margin-left: auto;
+  margin-right: 0.75rem;
+  font-size: 0.75rem;
+  color: var(--md-footer-fg-color--light);
+  white-space: nowrap;
+}
+
+.md-footer__mirror a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.md-footer__mirror a:hover {
+  color: var(--md-footer-fg-color);
+}
+
+@media (max-width: 600px) {
+  .md-footer__mirror {
+    margin: 0.25rem 0;
+    width: 100%;
+    white-space: normal;
+  }
+}
