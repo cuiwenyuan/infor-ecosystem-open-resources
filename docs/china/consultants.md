@@ -46,6 +46,7 @@ description: "中国地区 Infor 顾问与实施公司详细名录，包括润�
 ### 4. [戎马信息技术（上海）有限公司](../consultants/戎马信息技术_上海_有限公司.md)
 
 - **位置**：上海市松江区佘山镇
+- **官网**：[meltsoft.cn](http://www.meltsoft.cn)
 - **专长产品**：Infor LN, Infor APS
 - **行业**：制造业、企业信息化
 - **服务**：Infor LN 实施、APS 高级计划与排程、信息化&智能化系统解决方案

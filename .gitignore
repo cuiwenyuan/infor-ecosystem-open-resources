@@ -11,6 +11,7 @@ ENV/
 # MkDocs
 site/
 site-cn/
+.verify/
 
 # IDEs
 .vscode/
